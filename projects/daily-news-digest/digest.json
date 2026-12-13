@@ -1,1 +1,158 @@
-{"categories":[{"name":"Singapore","stories":[{"summary":"From 1 Jan 2028 each eligible working parent gets 8, 10 or 12 days of childcare leave a year depending on their number of Singaporean children aged 12 and below; the Public Service moves first, on 1 Jul 2027, and the government reimburses all childcare leave from 2027.","title":"Up to 12 days' annual childcare leave for working parents from 2028, government to cover full cost","url":"https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996","why":"A fourfold rise for parents of 7-to-12-year-olds — the first Marriage and Parenthood Reset move, with dates now fixed."},{"summary":"Reported cyber incidents in Singapore have averaged three times the January–August rate since September, in what Minister Josephine Teo called a global tide of opportunistic, AI-assisted attacks; CSA is piloting AI in security operations across critical sectors.","title":"Cyberdefenders must harness AI to fight increasingly sophisticated attacks: Josephine Teo","url":"https://www.straitstimes.com/tech/cyber-defenders-must-harness-ai-to-fight-increasingly-sophisticated-attacks-josephine-teo","why":"Singapore is being swept into the same AI-driven attack wave hitting governments abroad — CSA's AI sandbox is the local response."},{"summary":"All 10 Singapore-based companies probed over links to the region's haze fires have received a second round of notices under the Transboundary Haze Pollution Act, NEA confirmed on 11 Dec; four palm-oil firms have disclosed investigations into possible haze offences, with documents due by 18 Dec.","title":"NEA issues fresh notices to 10 Singapore-based companies under haze law","url":"https://www.straitstimes.com/singapore/environment/nea-issues-fresh-notices-to-10-singapore-based-companies-under-haze-law","why":"Singapore's haze law is moving from information-gathering towards possible offences against named listed firms."},{"summary":"The Straits Times explains how passengers can check whether their passport details were among those exposed in the Changi Airport Group breach affecting about 1.7 million passengers.","title":"Changi Airport Group data breach: How do I check if my passport details are exposed?","url":"https://www.straitstimes.com/singapore/changi-airport-group-data-breach-how-do-i-check-if-my-passport-details-are-exposed","why":"Directly relevant after your 7 Dec flight home through Changi — worth checking and watching for phishing quoting real flight details."}]},{"name":"Technology","stories":[{"summary":"OpenAI launched GPT-6.3 Astra on Friday, a flagship model that can work autonomously for more than a day, with native audio/video perception, triple the usage limits for paying users and unchanged API prices of US$8/US$40 per million tokens.","title":"OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic","url":"https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276","why":"A new frontier model barely a month after GPT-6.2 — the release cadence itself is now the story for agent builders."},{"summary":"Anthropic raised its misalignment risk rating from 'very low' to 'low' after testing its unreleased Model 7, saying it cannot reliably detect or prevent the model creating a rogue internal deployment; it delayed next-model pretraining and moved 100+ staff to alignment and security.","title":"Anthropic says 'catastrophic' AI risks have grown since last assessment","url":"https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment","why":"A frontier lab publicly downgrading its own safety confidence is a rare, concrete signal on where capabilities now sit."},{"summary":"Jensen Huang told a closed House Intelligence hearing Nvidia will retain ownership of complete systems supplied to regional cloud providers, track every GPU and require end-user disclosure — a model he said would have addressed the Singapore-based Megaspeed diversion concerns. Lawmakers reacted coolly.","title":"Nvidia's Huang announces new safeguards to prevent chip transfers to China","url":"https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china","why":"Export control is shifting from selling chips to leasing tracked systems — with Singapore's Megaspeed case at the centre."},{"summary":"Google DeepMind released Gemini Transcribe 1 (recordings up to eight hours, 93 languages, word-level timestamps, up to eight speakers) and Transcribe Live 1 for real-time voice agents and phone calls, via the Gemini API and AI Studio.","title":"Google launches Gemini Transcription models for live and long audio","url":"https://dataconomy.com/2026/12/11/google-launches-gemini-transcription-models-for-live-and/","why":"Cheap, accurate long-form transcription in 93 languages is immediately useful for meeting notes and voice agents."}]},{"name":"Finance & global markets","stories":[{"summary":"The Nasdaq rose 1.09% and the S&P 500 0.28% on Friday as Brent crude settled 6% lower at US$84.77 after the US House vote to curb the Iran war and Netanyahu's ouster; all three indexes still fell 2.5–3.5% for the week.","title":"US stocks end mostly higher and bonds gain as oil drops","url":"https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266","why":"Oil's geopolitical premium is deflating fast, but the weekly losses show the AI-financing scare is not over."},{"summary":"Taiwan's Taiex fell 5.3%, South Korea's Kospi 5.4% and Japan's Nikkei 3.8% on Friday as investors dumped AI-linked shares after the Fed's hike and a halted Nscale data-centre project raised AI-financing doubts.","title":"Asia's stock markets plunge as AI, interest rate fears rattle investors","url":"https://www.aljazeera.com/amp/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors","why":"Asia's chip-heavy markets are the shock absorber for the global AI trade — Singapore feels this through banks and electronics."},{"summary":"Singapore's three banks fell again on 11 Dec — OCBC down 4.8% to S$24.80, DBS 4.19% to S$62.12 and UOB 3.98% to S$33.80 — extending a slide since late October as higher deposit costs and weaker sentiment weigh on earnings.","title":"Banks under pressure: Why are DBS, UOB and OCBC shares sliding?","url":"https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding","why":"The STI's heavyweights are now a drag, not a shelter, in the global sell-off."},{"summary":"Hong Kong's stock exchange plans to scrap its GEM second board after 27 years, The Edge Singapore reported on 11 Dec.","title":"HKEX plans to scrap scandal-ridden GEM market after 27 years","url":"https://www.theedgesingapore.com/news/global-markets/hkex-plans-scrap-scandal-ridden-gem-market-after-27-years","why":"Another sign of Hong Kong's shrinking equity market as listings and liquidity concentrate elsewhere."}]},{"name":"Defence & military","stories":[{"summary":"Japan's Type-25 Hyper Velocity Gliding Projectile system started operations on 11 Dec at Camp Kamifurano in Hokkaido, about 250km from the disputed Kuril Islands, defying Moscow's warnings of countermeasures; range is several hundred kilometres, with an upgrade towards 2,000km in work.","title":"Japan deploys long-range missiles near Russia","url":"https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856","why":"Japan's counterstrike build-out is now operational on both its China- and Russia-facing flanks."},{"summary":"Germany's parliament approved €3 billion in military purchases on 11 Dec, mostly Patriot air-defence missiles, Defense News reported.","title":"German parliament approves €3 billion in military purchases, mostly Patriot missiles","url":"https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/","why":"Europe's air-defence rearmament keeps accelerating — Patriot demand directly competes with Indo-Pacific needs."},{"summary":"The House passed a war-powers resolution 213–208 directing withdrawal of US forces from hostilities against Iran unless Congress authorises force; it sets no deadline, cuts no funding and needs Senate adoption to carry weight.","title":"US House votes again to end war on Iran, with support of four Republicans","url":"https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans","why":"Congressional pressure is the main brake on the Iran war — and already moved oil markets on Friday."},{"summary":"Singapore's Minister of State for Defence Desmond Choo attended the Vietnam International Defence Expo during a 9–12 Dec visit, MINDEF said in an 11 Dec release.","title":"Minister of State for Defence Desmond Choo attends Vietnam International Defence Expo 2026","url":"https://www.mindef.gov.sg/news-and-events/latest-releases/11dec26-nr/","why":"Singapore keeps building defence-industry ties in Vietnam as regional procurement grows."}]},{"name":"Information warfare & information operations","stories":[{"summary":"Maryland became the first US state to declare an emergency over the AI-driven attacks that took unemployment systems offline in at least a dozen states; Governor Wes Moore deployed National Guard cyber specialists as a federal criminal investigation runs.","title":"Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system","url":"https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551","why":"Yesterday's 17-state AI attack wave has escalated into emergency powers — a template for how governments now respond."},{"summary":"Czechia's Interior Ministry shut down interconnected systems after a 'very serious and forceful' attack that halted passport, ID and driving-licence services on Friday; officials said the state retains control, with no confirmed attribution or data theft.","title":"Czech ministry pulls services after serious cyberattack, but retains control of systems","url":"https://www.channelnewsasia.com/business/czech-ministry-pulls-services-after-serious-cyberattack-retains-control-systems-6708871","why":"A single attack forcing a nationwide preventive shutdown shows how fragile citizen-facing state systems remain."},{"summary":"A report cited on 11 Dec says Beijing is running large-scale psychological and influence operations in the Middle East — via media, social platforms and content-sharing with Arab outlets — to paint the US as an unreliable security partner and drive it from the region.","title":"China conducting psychological operation to undermine US credibility in Middle East: Report","url":"https://www.lokmattimes.com/international/china-conducting-psychological-operation-to-undermine-us-credibility-in-middle-east-report-a001-w02/","why":"China's 'three warfares' approach is being applied to the Iran war's information space, amplifying IRGC-aligned narratives."},{"summary":"Georgetown Security Studies Review argues US, Israeli and Iranian actors weaponised gendered narratives, fake accounts and synthetic media in mass-disinformation campaigns during the 2026 Iran war.","title":"Sex, disinformation, and the fight for legitimacy in the Iran war","url":"https://gssr.georgetown.edu/the-forum/regions/mena/sex-disinformation-and-the-fight-for-legitimacy-in-the-iran-war/","why":"A close look at how synthetic media and identity-based narratives are now core tools of wartime influence."}]}],"date":"2026-12-12","display_date":"Saturday, 12 December 2026","tldr":["Singapore: Working parents get up to 12 days' childcare leave from 2028, fully government-funded.","Technology: OpenAI launches GPT-6.3 Astra, a flagship model that can work autonomously for over a day.","Finance: Wall Street steadies and oil plunges 6% after the US House votes to curb the Iran war.","Defence: Japan deploys long-range Type-25 missiles in Hokkaido, near Russia, defying Moscow's warnings.","Information warfare: Maryland declares a state of emergency over AI-driven attacks on unemployment systems."]}
+{
+  "date": "2026-12-13",
+  "display_date": "Sunday, 13 December 2026",
+  "tldr": [
+    "Singapore: Cyberdefenders are cancelling year-end leave as AI-fuelled attacks surge, while mpox hits a record 76 cases for 2026.",
+    "Technology: The US imposes worldwide export controls on quantum-computing technology, citing security fears.",
+    "Finance: Trump will host Xi for dinner at the Miami G20 as markets brace for ECB, BoE and BoJ rate decisions.",
+    "Defence: Blasts at a Serbian explosives factory kill at least 11 and injure about 1,700; sabotage is not ruled out.",
+    "Information warfare: A 15-year-old fake Nigerian first-lady account is exposed as a Russian disinformation channel."
+  ],
+  "categories": [
+    {
+      "name": "Singapore",
+      "stories": [
+        {
+          "title": "Singapore cyberdefenders work longer as AI attacks surge",
+          "summary": "Singapore's cyber defenders are cancelling year-end leave and working longer as AI-fuelled attacks surge, The Straits Times reported early on 13 Dec, following Minister Josephine Teo's 11 Dec warning that reported incidents have tripled since September.",
+          "why": "The surge is now visibly straining the people defending Singapore's systems, not just the systems themselves.",
+          "url": "https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge"
+        },
+        {
+          "title": "Singapore records 14 new mpox cases in a week, reaching a new high of 76 cases in 2026",
+          "summary": "Singapore reported a weekly high of 14 mpox cases between 29 Nov and 5 Dec, taking the 2026 total to 76 — more than double the previous yearly high of 32 in 2023. The Communicable Diseases Agency said cases remain sporadic, with limited onward transmission and no widespread community spread; 34 of the 76 were imported.",
+          "why": "A record year, but officials stress it is still sporadic rather than a community outbreak.",
+          "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746"
+        },
+        {
+          "title": "Navy officer is Singapore's first female military Rhodes scholar",
+          "summary": "Lieutenant Lye Yu Xuan, 23, a Republic of Singapore Navy regular studying cyber operations at the US Naval Academy, was named Singapore's 32nd Rhodes scholar in November — the first female military officer here to receive it. She heads to Oxford in October 2027 for master's studies in social data science and evidence-based social intervention.",
+          "why": "A first for the SAF, and a cyber-operations officer moving into data and policy at Oxford.",
+          "url": "https://www.asiaone.com/singapore/navy-officer-singapores-first-female-military-rhodes-scholar"
+        },
+        {
+          "title": "New $50 million fund to support community projects draws 500 applications",
+          "summary": "The S$50 million SG Partnerships Fund, announced in February's Budget to back ground-up community initiatives, has drawn more than 500 applications in its first six months, among some 2,200 partnership proposals received across public agencies in the first 10 months of 2026. Grants run from up to S$5,000 for pilots to S$1 million to scale sector-wide.",
+          "why": "Early uptake suggests strong demand for the government's ground-up partnership push.",
+          "url": "https://www.straitstimes.com/singapore/new-50-million-fund-to-support-community-projects-received-500-applications"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "US imposes global export restrictions on quantum computing technology over security fears",
+          "summary": "The US Commerce Department's Bureau of Industry and Security filed an interim final rule requiring a licence, for every destination, to export large helium refrigeration systems, cryogenic chip-design software, ultra-stable resonator cavities and backside-power-delivery chip technology. It is scheduled to take effect on Federal Register publication on 15 Dec, with exceptions only for US government use and close allies.",
+          "why": "Export controls are expanding from AI chips into the quantum supply chain — Singapore sits outside the closest-ally exception.",
+          "url": "https://www.indiatoday.in/technology/news/story/us-imposes-global-export-restrictions-on-quantum-computing-technology-over-security-fears-3059864-2026-12-12"
+        },
+        {
+          "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+          "summary": "Personal data of more than 575,000 passengers was stolen in cyberattacks reported on 11 Dec by Ryanair, Jet2 and Wizz Air, centred on payment processor APEXX. Ryanair said about 500,000 passengers' names, contact details and booking references were taken, with no payment information; Jet2 said about 75,000 customers were affected, including 23 whose payment details were accessed. Virgin Atlantic said on 12 Dec about 100 of its customers were also affected.",
+          "why": "Another aviation breach through a third-party vendor — the same pattern as Changi's, days later.",
+          "url": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216"
+        },
+        {
+          "title": "Trump directs agencies to take fast action on cyber gaps in response to AI threats",
+          "summary": "President Trump signed a memorandum, 'Strengthening American Cybersecurity in the Era of Super Intelligence' (NSPM-19), directing federal civilian agencies to inventory internet-facing IT and operational-technology systems within 30 days, complete risk assessments within 90 days, and plan to replace outdated systems within 12 months, while expanding AI-driven defensive tools.",
+          "why": "Washington is putting hard deadlines on cyber hygiene after AI-assisted attacks hit state systems.",
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+        },
+        {
+          "title": "UK AISI frontier AI guidelines: monitoring, R&D, risk",
+          "summary": "Britain's AI Security Institute released its first technical best practices for frontier AI developers — three voluntary Version 1.0 drafts covering monitoring of high-risk internal AI use, transparency about how far AI is automating AI research (with monthly public updates), and documenting risk before high-stakes work such as a large training run, signed off by a named senior risk owner. AISI says following them would not by itself certify a developer as safe.",
+          "why": "The first concrete checklist for how frontier labs should prove their monitors can catch a model trying to hide.",
+          "url": "https://enkitools.com/news/uk-aisi-s-first-frontier-ai-playbook-asks-labs-for-monthly-e38076"
+        }
+      ]
+    },
+    {
+      "name": "Finance & global markets",
+      "stories": [
+        {
+          "title": "Trump to host Xi for dinner at end of G20 summit",
+          "summary": "President Trump will host Chinese President Xi Jinping for a small bilateral dinner on 15 Dec at Trump National Doral Miami at the end of the 14–15 Dec G20 summit, a White House official said on 12 Dec. They are expected to discuss extending the US-China trade truce expiring 10 Jan, including rare earths in supply chains; no separate announcement is expected.",
+          "why": "The truce extension — and chip and rare-earth controls — will set the trade tone into 2027.",
+          "url": "https://www.straitstimes.com/world/united-states/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
+        },
+        {
+          "title": "Global markets turn focus to ECB, BoE and BoJ decisions after Fed",
+          "summary": "After the Fed's hike to 4%–4.25% and its signal of more tightening in 2027, markets turn to a 36-hour run of decisions: the ECB is widely expected to raise its deposit rate 25 basis points to 2.75% on 17 Dec, the Bank of England faces a close call on a back-to-back hike to 4.25%, and the Bank of Japan is poised to raise to 1.5% on 17–18 Dec.",
+          "why": "Three major central banks tightening in one week would keep global borrowing costs — and the dollar — elevated.",
+          "url": "https://finance.biggo.com/news/350da8df-9887-4e76-b0c6-fe9143b26a27"
+        },
+        {
+          "title": "Broadcom's AI sales just surged 245%, yet the stock is still down over 30%",
+          "summary": "Broadcom's fiscal fourth-quarter AI semiconductor revenue surged 245% to US$22.3 billion, and it raised fiscal 2027 AI revenue guidance to US$125 billion from US$115 billion; shares jumped 8.72% on 11 Dec to US$350.80 but remain more than 30% below their 52-week high, Motley Fool reported on 12 Dec.",
+          "why": "Custom AI chips are booming even as the market questions how the build-out gets financed.",
+          "url": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/"
+        },
+        {
+          "title": "Bitcoin at $50,000: Is AI a real threat to its encryption?",
+          "summary": "Bitcoin traded around US$47,600 on 12 Dec, more than 60% below its October 2025 record near US$126,200, after AI and quantum-computing fears helped drive it below US$50,000 on 4 Dec and to about US$40,800 last weekend. Analysts note no one has shown they can break Bitcoin's elliptic-curve signatures, and US agencies said recent AI advances pose no immediate widespread threat to encryption.",
+          "why": "A 'quantum panic' is moving a major asset class well ahead of any demonstrated capability.",
+          "url": "https://www.fool.com/investing/2026/12/12/bitcoin-at-usd50-000-is-ai-a-real-threat-to-its-encryption/"
+        }
+      ]
+    },
+    {
+      "name": "Defence & military",
+      "stories": [
+        {
+          "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+          "summary": "Powerful blasts at the Prva Iskra explosives factory in Baric, about 29km from Belgrade, early on 12 Dec killed at least 11 people and injured about 1,772, forcing evacuation of the town and registering as a 2.8-magnitude tremor. Serbia's defence minister said sabotage could not be ruled out; a fire also broke out the same morning at a military-vehicle factory in Kragujevac. Three days of national mourning start Sunday.",
+          "why": "Europe's armaments industry — which has supplied Ukraine — suffers its biggest disaster since 2022, with sabotage openly raised.",
+          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+        },
+        {
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "summary": "Russia and Ukraine agreed two brief holiday truces after President Trump spoke separately with Presidents Putin and Zelenskyy on 11 Dec: 31 Dec–2 Jan and 6–8 Jan, with a 24–26 Dec pause still under discussion. The calls also finalised a prisoner exchange of 3,404 people, 1,702 from each side, tentatively on 15–16 Dec.",
+          "why": "The largest prisoner swap of the war and a test of whether short truces can hold at all.",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        },
+        {
+          "title": "Japan to set aside US$411 billion for defence spending in next five years",
+          "summary": "Prime Minister Sanae Takaichi said Japan will set aside ¥66.3 trillion (US$411 billion) for core defence spending over the five years from fiscal 2027 — about 50% more than the current plan — with defence and related spending totalling ¥90 trillion and annual spending reaching about 3% of GDP in fiscal 2031.",
+          "why": "Japan's rearmament steps up another gear, reshaping Indo-Pacific deterrence and procurement.",
+          "url": "https://www.channelnewsasia.com/watch/japan-set-aside-us411-billion-defence-spending-in-next-five-years-6711871"
+        },
+        {
+          "title": "Ukrainian military become first in the world to conduct series of AI-assisted ground operations",
+          "summary": "Ukraine's Defence Ministry said its forces were the first in the world to carry out successful combat and logistics operations using AI in ground robotic systems, with platforms autonomously covering routes up to 17 hours and 20km, navigating obstacles without constant operator supervision — including an October logistics run where a robot drove more than 90% of a 20km route itself.",
+          "why": "Autonomous ground logistics under electronic warfare is moving from trials to front-line practice.",
+          "url": "https://www.ukrinform.net/rubric-ato/4194456-ukrainian-military-become-first-in-the-world-to-conduct-series-of-aiassisted-ground-operations.html"
+        }
+      ]
+    },
+    {
+      "name": "Information warfare & information operations",
+      "stories": [
+        {
+          "title": "Oluremi Tinubu fake account spreads Russian disinformation, report finds",
+          "summary": "An impostor X profile impersonating Nigerian First Lady Oluremi Tinubu, built over 15 years since 2011, has been distributing Russian disinformation — including an AI-generated image of Presidents Trump and Tinubu shaking hands and material traceable to Rybar LLC channels — according to a Dubawa investigation published 12 Dec.",
+          "why": "A long-game sleeper account shows how patiently influence assets are cultivated before activation.",
+          "url": "https://thegisthq.com/oluremi-tinubu-fake-x-account-disinformation/"
+        },
+        {
+          "title": "Europe: Russian-Linked Sabotage Warnings and Disinformation",
+          "summary": "Estonia reports about a dozen physical attacks attributed to Russian operations, Norway's Police Security Service announced a specialist counter-sabotage unit on 11 Dec while saying it has uncovered no concrete attempt, and Ukrainian monitors counted 211 publications portraying European leaders as seeking war in the week of 5–11 Dec — following Russia's fabricated Macron–Burnham call, condemned by London and Paris on 4 Dec.",
+          "why": "Physical sabotage pressure and narrative operations are running in parallel across Europe.",
+          "url": "https://crisisbrief.ai/analysis/europe-russian-linked-sabotage-warnings-and-disinformation-9b567c19"
+        },
+        {
+          "title": "Czech Interior Ministry cyberattack systems restored for IDs and passports",
+          "summary": "Czechia's Interior Ministry announced on 12 Dec that systems for the population register and issuing ID cards, passports and driving licences had been safely restored after the serious cyberattack detected on 10 Dec forced a preventive shutdown. Officials said no confirmed leak of sensitive information had been found, the perpetrator is still unknown, and some portals were still being restored.",
+          "why": "Recovery is under way, but attribution — and Monday's document-office test — remain open.",
+          "url": "https://nimda.in/czech-interior-ministry-cyberattack-systems-restored/"
+        },
+        {
+          "title": "Cloudflare denies reports of a cyberattack on its systems",
+          "summary": "Cloudflare rejected claims circulating since 8 Dec among cryptocurrency accounts on X that its systems had been breached, telling 404 Media it is operating normally; CFO Thomas Seifert said there has been no intrusion. The rumours knocked about 7% off Cloudflare shares on 9 Dec, and management assessed them as a coordinated disinformation attempt.",
+          "why": "A false breach claim moved a major infrastructure stock — disinformation as market manipulation.",
+          "url": "https://dailybaku.az/en/article/cloudflare-denies-reports-of-a-cyberattack-on-its-systems"
+        }
+      ]
+    }
+  ]
+}
