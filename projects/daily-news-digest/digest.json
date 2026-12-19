@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-18",
-  "display_date": "Friday, 18 December 2026",
+  "date": "2026-12-19",
+  "display_date": "Saturday, 19 December 2026",
   "tldr": [
-    "Singapore: An NSF who deserted to fight for Ukraine was jailed 3½ years; export growth also slowed sharply to 28.3% in November.",
-    "Technology: US Commerce Secretary Lutnick was grilled over Nvidia chips reaching China via Singapore-based Megaspeed.",
-    "Finance & global markets: Nasdaq jumped 4.1% as Nvidia surged about 12%; ECB hiked while Bank of England held.",
-    "Defence & military: US House rejected the $1.15 trillion defence bill for a third time, risking a first failure in 65 years.",
-    "Information warfare & information operations: A cyberattack halted Polish refiner Orlen's gas trading, blamed likely on the East."
+    "Singapore: PM Wong says the US is open to tariff relief if Singapore puts in place 'certain measures'; Instarem is shutting its consumer business.",
+    "Technology: Micron's record quarter still disappointed investors, while a DeepMind researcher quit warning of an 'AI Chernobyl'.",
+    "Finance & global markets: Wall Street rallied for a third day and the Bank of Japan hiked to a 31-year high of 1.5%.",
+    "Defence & military: Japan approved a record defence overhaul with 66.3 trillion yen over five years and a nuclear-submarine decision by March 2028.",
+    "Information warfare & information operations: Poland confirmed ransomware in the Orlen attack; North Korea-linked crypto theft hit a record $10 billion in 2026."
   ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months",
-          "summary": "Donovan Liaw Wei Heng, 24, was convicted on 17 Dec by subordinate military courts of desertion and abetting waging war against a power at peace with Singapore, after leaving in Sep 2022 to serve as a medic and front-line volunteer with Ukraine's armed forces. MINDEF and MHA warned participation could be misconstrued as Singapore taking sides.",
-          "why": "A clear signal on foreign-volunteer cases and Singapore's neutrality stance.",
-          "url": "https://www.straitstimes.com/singapore/courts-crime/nsf-who-went-awol-to-fight-in-russia-ukraine-war-jailed-for-3-years-and-6-months"
+          "title": "US open to tariff relief for Singapore if it puts in place 'certain measures': PM Wong",
+          "summary": "PM Lawrence Wong said on 17 Dec in Ottawa that the US may grant relief from additional tariffs if Singapore adopts certain measures, while Singapore disputes the USTR's excess-capacity and forced-labour findings behind a proposed tariff of up to 20%. Officials will keep engaging Washington on tariffs and chip licences in coming weeks.",
+          "why": "Tariffs and chip curbs are now linked tests of Singapore's trusted-hub status.",
+          "url": "https://www.businesstimes.com.sg/international/us-open-tariff-relief-singapore-if-it-puts-place-certain-measures-pm-wong"
         },
         {
-          "title": "Mastermind jailed for exploiting ICA's system to control Singpass accounts, gaining S$664,000",
-          "summary": "Ng Wei Chang, 31, was sentenced on 17 Dec to about eight years and nine months for masterminding a syndicate that exploited ICA's electronic change-of-address service to take over Singpass accounts, apply for credit cards and withdraw CPF monies, laundering S$1.5 million.",
-          "why": "Shows how a single government e-service loophole can cascade into identity and CPF fraud.",
-          "url": "https://www.channelnewsasia.com/singapore/mastermind-exploit-ica-address-change-system-control-singpass-6722556"
+          "title": "Sembcorp shares jump on Micron power deal, Senoko expansion",
+          "summary": "Sembcorp announced on 18 Dec a long-term deal to supply up to 700MW to Micron's Singapore operations from 2028 to 2042, while associate Senoko Energy will invest up to S$2.5 billion in two gas units adding about 1GW from 2030. Sembcorp shares rose 2.4% to S$6.35.",
+          "why": "AI and semiconductor demand is driving major new power capacity in Singapore.",
+          "url": "https://WWW.STRAITSTIMES.COM/business/companies-markets/sembcorp-shares-jump-2-on-micron-power-deal-2-5b-senoko-expansion"
         },
         {
-          "title": "'Only the paranoid survive': PM Wong on tiny S'pore finding opportunities in crisis",
-          "summary": "In an Ottawa fireside chat with Canadian PM Mark Carney on 17 Dec, PM Lawrence Wong highlighted AI as a way to transform public services, and the two leaders exchanged a Canada-Singapore Economic Partnership Framework covering emerging technologies, energy and security.",
-          "why": "Singapore is pairing AI adoption at home with new economic-security partnerships abroad.",
-          "url": "https://mothership.sg/2026/12/lawrence-wong-singapore-opportunities-crisis-canada/"
+          "title": "Instarem to shut down consumer business, including Amaze travel card services",
+          "summary": "Instarem will close its consumer business, Amaze card and remittance services on 31 Jan 2027, parent Nium announced on 18 Dec, about two weeks after a cybersecurity incident took the platform offline. Balances and InstaPoints will be refunded in full; MAS is following up and will assess whether regulatory action is warranted.",
+          "why": "A well-known Singapore travel-card and remittance service is ending after a cyber incident.",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
         },
         {
-          "title": "Singapore non-oil exports growth plunges sharply in November, missing expectations",
-          "summary": "Non-oil domestic exports rose 28.3% year on year in November, down from October's 79.8% and well below a 51.1% median forecast, as pharmaceutical shipments fell 80.5% from a high base while electronics surged 149.2% on AI demand. Shipments to the US fell 34.3%.",
-          "why": "The AI-chip boom is carrying exports while lumpy pharma and US demand swing the headline.",
-          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+          "title": "MyRepublic data breach exposes customer personal details",
+          "summary": "MyRepublic said on 18 Dec that unauthorised access to its customer support system on 14 Dec exposed names, NRIC/FIN numbers, phone numbers and emails of past and present customers, with fewer than 20 uploaded documents leaked. No payment, banking or password data was compromised; PDPC was informed on 17 Dec.",
+          "why": "Another Singapore breach in a fortnight-long run raises phishing risk from real personal data.",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach"
         },
         {
-          "title": "Johor eyes medical tourism boost from wider MediSave use, but can its hospitals cope?",
-          "summary": "Singapore plans by mid-2027 to let patients use MediSave for outpatient diagnostic scans at approved facilities in Malaysia, beyond current day-surgery and inpatient cover, with MOH hoping to add hospitals ahead of the RTS Link opening in Feb 2027. Experts warn Johor faces infrastructure and manpower gaps.",
-          "why": "Cross-border healthcare is set to grow, with capacity the binding constraint.",
-          "url": "https://www.channelnewsasia.com/asia/medisave-use-singapore-patients-malaysia-hospitals-6719901"
+          "title": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
+          "summary": "CNA reported on 19 Dec that authorities and tax experts say billions saved by US multinationals in Singapore, even under the 15% global minimum tax and domestic top-up tax from 2025, do not by themselves prove artificial profit shifting. MOF says profits should be taxed where substantive activity and value creation occur.",
+          "why": "Singapore's tax-hub reputation faces fresh scrutiny under global minimum-tax rules.",
+          "url": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341"
         }
       ]
     },
@@ -48,34 +48,28 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-          "summary": "In a three-hour Senate Banking hearing on 17 Dec, Howard Lutnick blamed Treasury and trade officials for a 17-month delay in blacklisting Singapore-based Megaspeed, which acquired billions in Nvidia AI chips, and said former Megaspeed executive Alice Huang could be indicted very soon. Megaspeed says its business is legitimate and is under US and Singapore investigation.",
-          "why": "Singapore sits at the centre of the US AI-chip export-control fight.",
-          "url": "https://www.channelnewsasia.com/world/commerce-secretary-lutnick-facing-bipartisan-anger-deflects-blame-nvidia-scandal-6723936"
+          "title": "Micron slides over 6% after sales outlook fails to impress investors",
+          "summary": "Micron reported fiscal Q1 revenue up 366% to US$63.6 billion and guided Q2 revenue to about US$68 billion, above average estimates but below some projections above US$70 billion. Shares fell more than 6% in extended trading on 17 Dec as export curbs, data-centre rules and weaker consumer demand clouded the outlook.",
+          "why": "Even record AI-memory growth is no longer enough to satisfy market expectations.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors"
         },
         {
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "summary": "The European Commission on 17 Dec fined TikTok a record €1.91 billion under the Digital Services Act and ordered it to disable infinite scroll, add screen-time breaks and stop minors using the service at night, with an action plan due by late May 2027. TikTok said it will appeal.",
-          "why": "The EU is now regulating engagement design itself, not just content.",
-          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
+          "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl' and calling for slowdown",
+          "summary": "Neel Nanda, lead on Google DeepMind's mechanistic interpretability team, resigned on 17 Dec warning the industry risks losing the ability to monitor models and could trigger a dramatic 'AI Chernobyl' incident. He joined AI risk evaluator Metr and backs pacing development rather than an indefinite pause; Google declined to comment.",
+          "why": "A senior interpretability researcher says safety monitoring is falling behind capability growth.",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
         },
         {
-          "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-          "summary": "Microsoft and Amazon joined the White House Accord on Super Intelligence, a non-binding pact to keep AI models working as intended and fix problems quickly, joining OpenAI, Anthropic, Nvidia, Meta and Google. Microsoft president Brad Smith warned firms are struggling with AI-powered cyber-attacks and next year could feel ten times worse.",
-          "why": "Voluntary AI safety pledges are expanding even as cyber risk accelerates.",
-          "url": "https://www.bbc.com/news/articles/cq98xxl48wy6o"
+          "title": "Taiwan's Foxconn helping with probe into theft of computer chips sold in China",
+          "summary": "Foxconn said it is cooperating after reports that nearly 100 Nvidia chips were stolen over several months from subsidiary Ingrasys in Hsinchu and sold in Hong Kong and mainland China. About a dozen people were detained, suspected employees were dismissed, and prosecutors said at least 90 chips reached mainland China.",
+          "why": "Physical chip diversion is bypassing export controls despite tighter licensing.",
+          "url": "https://www.usnews.com/news/business/articles/2026-12-18/taiwans-foxconn-helping-with-a-probe-into-theft-of-computer-chips-sold-in-china"
         },
         {
-          "title": "Samsung and TSMC Investments Help U.S. Grasp AI Chip Production",
-          "summary": "TSMC announced an additional $22.6 billion for a 2nm fab complex in Texas, reported 18 Dec, alongside Samsung raising its Texas commitment to up to $133 billion and Apple committing about $8.5 billion to Micron memory. TSMC's total US plans now reach about $288 billion.",
-          "why": "Advanced chip production is shifting to the US at unprecedented scale.",
-          "url": "https://www.chosun.com/english/industry-en/2026/12/18/I2SGODDHZJBBRBK5U56KHAWBMI/"
-        },
-        {
-          "title": "Anthropic seeks US$17 billion debt deal to buy Nvidia chips",
-          "summary": "Anthropic is in early talks with Apollo, Blackstone and Goldman Sachs to raise about $17 billion to buy Nvidia chips, in what would be the first deal under Nvidia's $500 billion financing platform, with size and structure still subject to change.",
-          "why": "AI compute is increasingly debt-financed, raising circular-financing concerns.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips"
+          "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "summary": "London's High Court on 18 Dec dismissed Meta's challenge to Ofcom calculating Online Safety Act fees and potential fines on qualifying worldwide revenue, finding the method lawful. Fines can reach 10% of worldwide revenue or £18 million, whichever is greater.",
+          "why": "UK platform regulation now has court-backed global-revenue penalties.",
+          "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo"
         }
       ]
     },
@@ -83,28 +77,34 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
-          "summary": "US stocks rallied sharply on 17 Dec, with the Nasdaq up 4.14% to 24,420.18, S&P 500 up 3.19% and Dow up 2.21%, as Nvidia surged about 12% for its biggest gain since Jensen Huang's reinstatement as CEO on 23 Nov.",
-          "why": "The AI trade snapped back violently after a two-month sell-off.",
-          "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121"
+          "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+          "summary": "US stocks closed higher for a third straight session on 18 Dec, with the S&P 500 up 1.46% to 7,301.33, Nasdaq up 1.92% to 24,888.18 and Dow up 1.23% to 49,574.63. The Nasdaq gained about 5.5% for the week despite Micron sliding after earnings.",
+          "why": "The AI-led rebound is broadening even as individual chip names wobble.",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
         },
         {
-          "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
-          "summary": "The Bank of England unexpectedly held Bank Rate at 4% in a 5-4 vote on 17 Dec while the ECB raised its deposit rate to 2.75% for a third hike this year, with both hinting they may pause even as markets expect further Fed hikes in 2027. Bank of Japan decides on 18 Dec, with a hike to 1.50% widely expected.",
-          "why": "Synchronised global tightening is cracking, with currency implications.",
-          "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/"
+          "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+          "summary": "The Bank of Japan raised its policy rate 25 basis points to 1.5% on 18 Dec in a 7-2 vote, the highest since 1995 and third hike of 2026, as core inflation hit 2.6% in November. Governor Ueda warned the yen's slide is feeding inflation and signalled more tightening in 2027.",
+          "why": "Japan is tightening into a weak yen while the Fed also projects more hikes.",
+          "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716"
         },
         {
-          "title": "Oil climbs 4% on Dec 17 after Middle East tanker attacks",
-          "summary": "Brent settled 4% higher at $89.66 a barrel and WTI at $81.51 on 17 Dec after maritime sources said Iran struck at least eight oil tankers in 24 hours, the heaviest single-day toll since February, reviving Hormuz supply fears.",
-          "why": "Tanker attacks are repricing energy risk for importers like Singapore.",
-          "url": "https://www.nationthailand.com/news/world/40074764"
+          "title": "Singapore banks suffer US$44 billion rout on AI lending fears",
+          "summary": "DBS, UOB and OCBC have shed US$44 billion in market value since the US tightened chip export restrictions in mid-November, on concerns over loans to Southeast Asian data-centre developers. Data-centre loans are under 2% of DBS and UOB loans and about 3% at OCBC, but Citi downgraded DBS and warned selling could extend into early 2027.",
+          "why": "US chip curbs are repricing Singapore bank earnings through data-centre exposure.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears"
         },
         {
-          "title": "JPMorgan says STI dip offers entry point for Singapore stocks in 2027",
-          "summary": "JPMorgan's 17 Dec Singapore outlook set base and bull STI targets of 6,000 and 6,200 for 2027, calling the correction overdone after the index fell below 5,000 and DBS slipped below S$60. The STI closed 17 Dec down 1.4% at 4,687.85 as banks dragged.",
-          "why": "A major bank sees Singapore equities as cheap despite bank and AI worries.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/jpmorgan-sees-sti-dip-entry-point-sets-6200-bull-target-2027"
+          "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
+          "summary": "Brent rose 0.4% on 18 Dec to US$90.02 a barrel, up 6.2% for the week from a four-month low, after maritime sources said Iran struck at least eight oil tankers in 24 hours. WTI eased to US$81.25 but gained 5.2% for the week.",
+          "why": "Hormuz tanker attacks are rebuilding an energy risk premium for importers.",
+          "url": "https://www.nationthailand.com/news/world/40074805"
+        },
+        {
+          "title": "STI gains 0.4% amid broader rise in Asia markets",
+          "summary": "The Straits Times Index rose 0.4%, or 17.58 points, to 4,705.43 on 18 Dec, tracking regional gains, with Genting Singapore leading at +3.9% and Singapore Airlines the weakest constituent at -1.7%.",
+          "why": "Singapore stocks stabilised, but remain well below 5,000 after the bank rout.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-gains-0-4-amid-broader-rise-asia-markets"
         }
       ]
     },
@@ -112,34 +112,34 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "US House rejects $1.15 trillion defence bill for third time",
-          "summary": "The House voted 216-205 against the National Defense Authorization Act, with 15 Republicans joining Democrats objecting to Iran war spending, raising the prospect Congress fails to pass the annual bill for the first time since 1961. Troop pay rises and new construction would be put on hold.",
-          "why": "US defence policy and procurement face rare legislative paralysis.",
-          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+          "title": "Drones, arms exports: What's in Japan's new national security strategy?",
+          "summary": "Japan's cabinet on 18 Dec approved revised security documents and a record 66.3 trillion yen five-year defence plan, emphasising AI, unmanned systems, counterstrike missiles and domestic production. Tokyo aims for 80,000 commercial drones a year by 2030 as surge capacity and will decide on nuclear-powered submarines by March 2028; China condemned the revision.",
+          "why": "Japan's biggest post-war buildup reshapes Indo-Pacific deterrence and arms exports.",
+          "url": "https://www.aljazeera.com/amp/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
         },
         {
-          "title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
-          "summary": "Von der Leyen and Zelenskyy signed a memorandum on 17 Dec to scale production of battle-proven counter-drone and counter-missile systems, with €1 billion to be moved into grants for manufacturers and concrete results targeted in 2027, alongside a €2.9 billion Ukraine Facility disbursement.",
-          "why": "Europe is industrialising Ukraine's battlefield drone experience.",
-          "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en"
+          "title": "Three more F-16Vs from US arrive in Taiwan",
+          "summary": "Three F-16V Block 70 jets landed at Chihhang Air Base on 18 Dec, bringing deliveries to eight of 66 ordered in 2019, with three more expected later in December. The jets are part of a roughly US$30 billion backlog of delayed US arms for Taiwan.",
+          "why": "Deliveries are moving, but most of Taiwan's ordered fighters are still outstanding.",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869702"
         },
         {
-          "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-          "summary": "Germany's budget committee approved 15 defence projects worth €20.7 billion, including a first Taurus NEO cruise missile lot with Spain and Sweden, 75 additional Leopard 2A8 tanks, Patriot modernisation and missile early-warning satellites.",
-          "why": "Germany's rearmament is moving from pledges to signed programmes.",
-          "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/"
+          "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+          "summary": "Ukrainian drones attacked the Crimean bridge on 18 Dec, Moscow said, suspending train traffic for several hours before it resumed; damage was unclear and Kyiv did not immediately claim responsibility. Road traffic has been suspended since a November strike collapsed an arch.",
+          "why": "Ukraine keeps targeting the Kerch link ahead of US-brokered holiday ceasefires.",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281"
         },
         {
-          "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-          "summary": "The European Defence Fund's 2027 work programme allocates about €1 billion across 29 topics, including €24 million for a full-scale electromagnetic railgun demonstrator, €40 million for a laser effector above 100kW, and funding for drone swarms and affordable long-range drone munitions.",
-          "why": "Directed-energy and swarm weapons are entering funded European development.",
-          "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/"
+          "title": "Germany, RTX's Raytheon ink $1.9 billion deal for Patriot fire units",
+          "summary": "Raytheon won a US$1.9 billion contract for new truck-mounted Patriot fire units for Germany, upgrading mobility and drone detection with lessons from Ukraine. It is part of 15 German defence initiatives worth about US$22.2 billion approved this week.",
+          "why": "Germany is making air defence more mobile and survivable against drones and missiles.",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
         },
         {
-          "title": "Malaysia, Cambodia to push defence ties",
-          "summary": "Malaysian Defence Minister Mohamed Khaled Nordin met Cambodia's Tea Seiha in Kuala Lumpur on 17 Dec to expand cooperation in military training, defence industry and capacity building, reaffirming ASEAN-led mechanisms and peaceful dispute resolution.",
-          "why": "ASEAN defence-industrial cooperation is deepening closer to home.",
-          "url": "https://www.thestar.com.my/news/nation/2026/12/18/malaysia-cambodia-to-push-defence-ties"
+          "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+          "summary": "Romania's defence ministry said authorities prevented multiple Russian-coordinated sabotage attempts since late November targeting the Mihail Kogalniceanu NATO airbase, drone and explosives makers, and energy sites. Recruiters allegedly used Telegram job ads and crypto payments to hire vulnerable foreign citizens.",
+          "why": "Hybrid sabotage recruitment is targeting NATO's eastern flank infrastructure.",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
         }
       ]
     },
@@ -147,28 +147,34 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
-          "summary": "Polish energy group Orlen halted gas trading on the Polish power exchange on 17 Dec after a cyberattack forced its Plock refinery to disconnect from IT systems and affected petrol-station payments and Czech and Lithuanian operations. A spokesperson said the attack was likely from the East; Poland's digital minister warned of intensifying AI-assisted attacks.",
-          "why": "Critical energy infrastructure remains a prime hybrid-warfare target.",
-          "url": "https://www.channelnewsasia.com/business/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations-6723206"
+          "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+          "summary": "Poland's digital minister confirmed on 18 Dec that ransomware was used against Orlen, which halted gas trading, disrupted fuel distribution and card payments, and disconnected its Plock refinery from IT systems before restoring fuel depots. Utility Tauron separately probed a customer-data breach; officials said there was no evidence linking the incidents and no formal attribution yet.",
+          "why": "Energy IT attacks can disrupt fuel and payments without stopping production.",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
         },
         {
-          "title": "'Merz anti-stress toy'. A review of Russian fakes from 9-15 December 2026",
-          "summary": "Detector Media documented 10 Russian disinformation attempts from 9-15 Dec, including fabricated Politico, BBC, DW, Reuters and CNN-branded videos claiming Poland plans to occupy western Ukraine and mass dismissals at Germany's BND, linked to the Matryoshka campaign.",
-          "why": "Brand-jacking fake news videos remain a core Russian IO tactic.",
-          "url": "https://en.detector.media/post/merz-anti-stress-toy-a-review-of-russian-fakes-from-9-15-december-2026"
+          "title": "North Korean hackers take record US$8 billion in crypto as AI fuels huge heists",
+          "summary": "Chainalysis reported crypto theft topped a record US$10 billion in 2026 to early December, more than double 2025, with suspected North Korea-linked attackers taking nearly US$8 billion across 41 attacks. October's US$6.4 billion Binance heist alone made up about 65% of the total; Pyongyang denies involvement.",
+          "why": "State-linked crypto theft is now a major revenue stream, amplified by AI and social engineering.",
+          "url": "https://www.scmp.com/week-asia/economics/article/3378540/north-korean-hackers-take-record-us8-billion-crypto-ai-fuels-huge-heists"
         },
         {
-          "title": "Cyber based influence campaigns December 7th - 13th 2026 Report",
-          "summary": "Cyfluence Research's weekly report highlights a forged Macron-Burnham transcript amplified by Russian state media, 230 Russian false claims targeting French centrists, and 243 inauthentic Threads accounts posing as Taiwanese citizens in suspected PRC-linked operations gathering over 25 million views.",
-          "why": "Influence operations are scaling across Europe and Taiwan simultaneously.",
-          "url": "https://www.cyfluence-research.org/post/cyber-based-influence-campaigns-december-7th-13th-2026-report"
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "summary": "Researchers reported on 18 Dec a suspected Iranian espionage campaign using fake Atlantic Council meeting and CBS News guest-booking pages to trick think-tank fellows and former officials into installing macOS and Windows backdoors. No victims had been identified as of 14 Dec, and the named institutions were not compromised.",
+          "why": "Invitation lures remain an effective route into policy-expert networks.",
+          "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
         },
         {
-          "title": "Thai Defence Ministry issues 11 social media rules for troops, bans feeding secrets into unapproved AI tools",
-          "summary": "Thailand's Defence Ministry order, reported this week, bars personnel from entering Secret or Top Secret information into unapproved AI tools, requires geotags off in operational areas, and bans posting locations, movements or plans exploitable through OSINT.",
-          "why": "Regional militaries are tightening OPSEC against AI and OSINT leakage.",
-          "url": "https://asianews.network/thai-defence-ministry-issues-11-social-media-rules-for-troops-bans-feeding-secrets-into-unapproved-ai-tools/"
+          "title": "EDF intel chief: Russia waging an information war in the Baltic",
+          "summary": "Estonian Defence Forces intelligence chief Col Ants Kiviselg said on 18 Dec Russia is waging an active information war in the Baltic region, using forums, media and military displays around Kaliningrad to heighten threat perceptions and weaken support for Ukraine, while actual deployments were broadly in line with previous years.",
+          "why": "Cognitive pressure can exceed physical military movement in the Baltic.",
+          "url": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic"
+        },
+        {
+          "title": "Foreign interference: Italy faces a growing information security challenge ahead of 2027 elections",
+          "summary": "Italy is strengthening cyber defences ahead of 2027 parliamentary elections, with intelligence assessments warning cybercrime may conceal state destabilisation and AI-powered influence operations. Plans include €525 million over two years against hybrid threats and new National Cybersecurity Agency hubs in Milan and Naples.",
+          "why": "Election interference is being treated as a combined cyber, information and economic threat.",
+          "url": "https://decode39.com/17992/foreign-interference-italy-faces-a-growing-information-security-challenge-ahead-of-2027-elections/"
         }
       ]
     }
