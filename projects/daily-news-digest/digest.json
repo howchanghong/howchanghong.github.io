@@ -1,46 +1,37 @@
 {
-  "date": "2026-12-20",
-  "display_date": "Sunday, 20 December 2026",
-  "tldr": [
-    "Singapore: Singapore unveiled its first F-35B in Texas, while Seedly and other local firms disclosed fresh data breaches.",
-    "Technology: Google launched Gemini Helium and China-led WAICO began substantive operations in Shanghai.",
-    "Finance & global markets: Global stocks rose over 1% after the BOJ hike, and Anthropic closed above US$2 trillion before joining the Nasdaq-100.",
-    "Defence & military: Romania blamed Russia for drone strikes on three merchant ships and shot down another drone over the Black Sea.",
-    "Information warfare & information operations: A Singapore-fronted fake firm was linked to the record Binance crypto heist, and Poland said the Orlen and Tauron attacks were unrelated."
-  ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027",
-          "summary": "Singapore unveiled the first of 12 F-35Bs it is acquiring, alongside eight F-35As, at Lockheed Martin's Fort Worth facility on 19 Dec Singapore time. Chief of Air Force Maj-Gen Kelvin Fan officiated; RSAF aircrew training begins in 2027 at Ebbing Air National Guard Base, as F-16s are retired from the mid-2030s.",
-          "why": "The rollout is a key milestone for the RSAF's future fighter fleet with the F-35A and F-15SG.",
-          "url": "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561"
+          "summary": "Singapore appointed a second panel of 13 independent experts and five companies on 11 Dec, disclosed in reporting on 20 Dec, to advise ahead of a 2027 IAEA Integrated Nuclear Infrastructure Review. The Energy Market Authority said the panel will advise on technical, legal and institutional readiness; Singapore has not decided whether to deploy nuclear energy, and contracts run to November 2031.",
+          "title": "Singapore appoints more experts, including ex-directors of UN atomic agency, ahead of 2027 nuclear review",
+          "url": "https://www.straitstimes.com/singapore/environment/spore-appoints-more-experts-including-ex-directors-of-un-atomic-agency-before-2027-nuclear-review",
+          "why": "The appointments show capability-building is proceeding well before any deployment decision."
         },
         {
-          "title": "US bans 13 Singaporean firms, dozens of others from buying Nvidia chips",
-          "summary": "The US added 13 Singaporean and nine Malaysian firms among 47 entities in 12 countries to its Entity List effective 18 Dec, barring them from buying Nvidia AI chips over diversion risk to China. Listed firms include Aolani Cloud and Aperia International, linked in reporting to Megaspeed-associated networks.",
-          "why": "Singapore's role in AI compute supply chains is under intensifying US export-control scrutiny.",
-          "url": "https://www.theedgesingapore.com/news/artificial-intelligence/us-bars-47-entities-singapore-malaysia-other-countries-buying-nvidia-ai"
+          "summary": "IKEA Singapore said on 20 Dec it was notified on 14 Dec of a breach at Yotpo, which manages product reviews, exposing first names, surname initials, emails, countries, reviews, ratings and order numbers and dates. It said the breach was contained, with no indication payment details or passwords were affected, and reported it to authorities.",
+          "title": "IKEA Singapore customer data exposed in breach involving third-party vendor Yotpo",
+          "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
+          "why": "One vendor compromise has now hit several Singapore retailers, creating phishing-ready customer data."
         },
         {
-          "title": "Seedly hit by data breach; some users' financial account details, personal information exposed",
-          "summary": "Seedly said unauthorised access discovered on 15 Dec exposed names, emails and phone numbers, and for some former expense-tracking users, linked bank and insurer account balances, transaction records, account numbers and masked card details. It found no evidence passwords were accessed, notified PDPC, and CSA sent remediation advice on 19 Dec; the number affected is unclear.",
-          "why": "Data from a discontinued feature that was to be deleted may still have been exposed, raising phishing risk.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/seedly-hit-data-breach-some-users-financial-account-details-personal-information-exposed"
+          "summary": "Police confirmed on 20 Dec that a report was lodged and investigations are ongoing into an image showing cyclists holding protest placards on Tanah Merah Coast Road, believed to be AI-generated. The image was posted on 14 Dec, later removed, and the post marked as containing AI content.",
+          "title": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road",
+          "url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
+          "why": "Synthetic protest imagery can mislead the public about unauthorised demonstrations in Singapore."
         },
         {
-          "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
-          "summary": "MoneyMax said on 18 Dec it was investigating unauthorised access to some servers detected on 16 Dec, while Beyond The Vines told customers loyalty provider Yotpo had exposed emails and, where available, names, phone numbers and order details. Angra Wine & Spirit also reported a compromised WhatsApp account, amid CSA data showing reported incidents tripled since September.",
-          "why": "The breach wave is spreading across retail, finance and hospitality through vendors and accounts.",
-          "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+          "summary": "Singapore inflation figures due on 23 Dec will test whether price pressures are rising again, after MAS survey economists cut 2027 headline and core inflation forecasts to 1.9% and raised growth expectations to 3.8%. Local bank shares stayed under pressure last week, with DBS closing at S$59.30 on 18 Dec, down 4.66% for the week.",
+          "title": "Singapore inflation outlook in focus, banks under pressure",
+          "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+          "why": "The data will shape expectations for MAS policy and bank earnings into 2027."
         },
         {
-          "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
-          "summary": "The Communicable Diseases Agency's Disease Forecasting Hub combines six AI and statistical models, fed by about 300 weekly swabs from over 260 clinics, to forecast COVID-19 and flu waves up to four weeks ahead. CDA is exploring expansion to more diseases as flu positivity eased from 41% in the week ending 5 Dec to 28% the following week.",
-          "why": "Earlier surge warning could help hospitals and clinics plan through the December-March flu season.",
-          "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431"
+          "summary": "Six hawker centres will close for cleaning during the week of 21 to 27 Dec, AsiaOne reported on 21 Dec.",
+          "title": "6 hawker centres to close for cleaning from Dec 21 to 27",
+          "url": "https://www.asiaone.com/singapore/hawker-centre-closure-cleaning-2026-fourth-week-december",
+          "why": "A practical heads-up for anyone planning meals at affected centres this week."
         }
       ]
     },
@@ -48,34 +39,34 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Google launches Gemini Helium, touting 'best-in-class intelligence' for high volume workflows",
-          "summary": "Google launched Gemini Helium on 18-19 Dec for high-frequency workflows, parallel subagents and coding, priced at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1 million-token context window. Google says it matches Gemini Hydrogen's top intelligence score using over 40% fewer output tokens and is rolling out via API, AI Studio, Antigravity and the Gemini app.",
-          "why": "Efficiency, not just peak capability, is becoming the main AI model battleground.",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
+          "summary": "US senators on 20 Dec passed three bills tightening chip export controls, including location verification for exported chips, congressional oversight of export licences, and pressure on allies to match restrictions on chipmaking equipment sales to China. The package now goes to the House, with a vote expected on 21 Dec.",
+          "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "why": "Allied supply chains, including ASML and Singapore-linked compute firms, face wider controls."
         },
         {
-          "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
-          "summary": "The China-led World Artificial Intelligence Cooperation Organisation held its first council plenary in Shanghai on 19 Dec, adopted internal rules, appointed its first secretary-general and entered substantive operation with 38 members. Foreign Minister Wang Yi urged technical guard rails against unrestrained AI development and competition.",
-          "why": "WAICO gives Beijing an institutional rival to US-led AI and chip supply-chain blocs.",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session"
+          "summary": "Huawei told suppliers it targets more than 2 million AI chip shipments in 2027, roughly double 2026 Ascend shipments of over 1 million, Reuters reporting said on 20 Dec. The target is planning guidance, not a forecast, and China's high-bandwidth memory shortage may force use of older memory in some products.",
+          "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-11013463/",
+          "why": "Memory, not just logic chips, is the binding constraint on China's AI build-out."
         },
         {
-          "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-          "summary": "MIT Lincoln Laboratory's vector diamond magnetic navigation sensor, developed with the US Defense Innovation Unit and Frequency Electronics, measures Earth's crustal magnetic field direction and magnitude to navigate without GPS. Flight tests in 2025-26 followed earlier proof that it works where scalar sensors fail; it is being prepared for aerial, and potentially undersea and space, use.",
-          "why": "Unjammable navigation matters as GPS jamming and spoofing spread in contested operations.",
-          "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
+          "summary": "OpenAI said its models built and tuned a custom software kernel for Etched inference chips to 97% of theoretical speed in 28 hours, in results published 20 Dec from an 18 Dec announcement. Figures are self-reported, with no independent replication, released code, or announced deal to buy Etched hardware.",
+          "title": "OpenAI automates custom AI chip software in 28 hours",
+          "url": "https://nrb.bg/en/openai-automates-custom-ai-chip-software-in-28-hours/",
+          "why": "AI-written kernels could weaken Nvidia's software moat by easing rival silicon adoption."
         },
         {
-          "title": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
-          "summary": "Microsoft on 18 Dec brought forward its target for critical products and services to adopt post-quantum cryptography from 2029 to end-2027, after frontier AI labs found new attacks on the mathematics behind current cryptography. It joined the Post-Quantum Cryptography Alliance and will publish a detailed roadmap in late January 2027.",
-          "why": "AI may weaken today's encryption before quantum computers do, forcing faster migration.",
-          "url": "https://www.thehindu.com/business/Industry/microsoft-advances-post-quantum-security-deadline-to-2027-citing-ai-risks/article71832671.ece"
+          "summary": "CBC reported on 20 Dec on quantum computers and cybersecurity warnings from tech companies urging protection against future quantum threats to encryption.",
+          "title": "What are quantum computers and why are tech companies urging us to protect ourselves against them?",
+          "url": "https://www.cbc.ca/news/science/quantum-computers-cybersecurity-warnings-9.7463742",
+          "why": "Post-quantum migration is moving from theory to corporate deadlines."
         },
         {
-          "title": "U.S. Drafts Chip Location Rule That Would Shut Down AI Chips Diverted to China",
-          "summary": "Commerce Secretary Howard Lutnick told senators on 17 Dec that a rule due within weeks would require location-verification software on export-restricted AI chips and shut down chips reaching China, after scrutiny of Singapore-based Megaspeed. No rule text has been published; Nvidia's existing Fleet Intelligence verifies location for audits but does not disable chips.",
-          "why": "Chip enforcement is moving from licences to hardware-level location control.",
-          "url": "https://computernik.net/articles/us-drafts-chip-location-rule-would-shut-down-ai-chips-diverted-china"
+          "summary": "The Atlantic reported on 20-21 Dec on Rainmaker, a startup using drone cloud-seeding with silver iodide to increase rain and snow in the drought-hit American West, with contracts in Idaho and Utah. The company claims early precipitation gains, while independent proof that seeding delivers appreciable water remains contested.",
+          "title": "A 26-Year-Old Thinks He's Solved the West's Water Crisis",
+          "url": "https://www.theatlantic.com/science/2026/12/cloud-seeding-utah-rainmaker/689803/",
+          "why": "Weather-modification drones are becoming a commercial water-supply bet."
         }
       ]
     },
@@ -83,34 +74,34 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "Global stocks up over 1%; yen briefly strengthens after BOJ hike",
-          "summary": "Major indices finished over 1% higher on 18 Dec as the Nasdaq rose 1.92% to 24,888.18, the S&P 500 gained 1.46% to 7,301.33 and the Dow added 1.23% to 49,574.63, extending a three-day rally. The yen briefly strengthened after the Bank of Japan hiked, then eased to 161.68 per dollar, while MSCI's global gauge rose 1.21%.",
-          "why": "Markets absorbed tighter Japanese policy while AI shares rebounded from a two-month sell-off.",
-          "url": "https://theedgemalaysia.com/node/830395"
+          "summary": "Asian stocks faced renewed headwinds on 20 Dec after the US Senate passed measures curbing China's access to AI technology, threatening a tech rally into a holiday-shortened week. Brent crude had hit US$90 a barrel on Friday, capping its biggest weekly gain in three months, while the US 10-year yield ended at 4.98%.",
+          "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+          "url": "https://www.swissinfo.ch/eng/stocks-in-asia-may-slip-on-us-chip-export-curbs:-markets-wrap/92575480",
+          "why": "Chip controls and Gulf shipping attacks are the twin risks for Monday's open."
         },
         {
-          "title": "Anthropic joins the Nasdaq-100 at $2.05 trillion, No. 7 of 100",
-          "summary": "Anthropic shares jumped 12.8% on 18 Dec to a record US$155.07, valuing it above US$2 trillion ahead of joining the Nasdaq-100 before Monday's open as its seventh-largest component. The stock is about 87% above its US$83 November IPO price, with index funds forced to buy for the inclusion.",
-          "why": "Passive index flows are amplifying AI valuations at unprecedented scale.",
-          "url": "https://stockdecider.com/research/anthropic-nasdaq-100-2026"
+          "summary": "Alphabet reported paying US$362 million in income tax across the EU outside Ireland in 2025, despite about US$100 billion in European sales, in its first public EU country-by-country tax filing reported on 20 Dec. It reported US$6.2 billion profit and US$1.1 billion tax in Ireland, and over 90% of group profit in the United States.",
+          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+          "url": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
+          "why": "New transparency rules give European lawmakers concrete figures for digital-tax debates."
         },
         {
-          "title": "French government survives no-confidence votes with far right's support to pass 2027 budget",
-          "summary": "France adopted its 2027 state and social-security budgets on 18 Dec after four final no-confidence motions fell far short of the 288 votes needed, as the far-right National Rally declined to topple the minority government. The budget targets a deficit of 5% of GDP in 2027, down from 5.4%, with public debt around 120% of GDP.",
-          "why": "Passage removes near-term fiscal crisis risk, but France's debt path remains under market watch.",
-          "url": "https://www.lemonde.fr/en/politics/article/2026/12/19/french-government-survives-no-confidence-votes-with-far-right-s-support-to-pass-2027-budget_6808111_5.html"
+          "summary": "Gold fell nearly 2% ahead of Christmas week, with spot gold around US$3,657 an ounce on 20 Dec after a second weekly loss, as a stronger dollar and expectations of further Federal Reserve rate increases weighed on bullion. The dollar index ended near 106.28, up for an eighth straight week.",
+          "title": "Gold slips nearly 2% ahead of Christmas week: is the dip a buying chance or a warning?",
+          "url": "https://www.ndtvprofit.com/markets/gold-slips-nearly-2-ahead-of-christmas-week-is-the-dip-a-buying-chance-or-a-warning-12491378",
+          "why": "Bullion is signalling tighter-for-longer US policy despite geopolitical risk."
         },
         {
-          "title": "Brent Crude Gains 6.2% for Biggest Weekly Rise in Two Months as Iran Reports More Hormuz Tanker Fires",
-          "summary": "Brent settled at US$90.02 a barrel on 18 Dec, up 6.19% for the week, after Iran reportedly struck at least eight tankers in one day. On 19 Dec Iran's Revolutionary Guards said two more tankers caught fire after explosions in the Strait of Hormuz, taking December's reported total to about 30.",
-          "why": "Shipping attacks beyond Hormuz are sustaining an energy security premium.",
-          "url": "https://ishookfinance.com/brent-crude-gains-6-2-percent-biggest-weekly-rise-two-months-iran-hormuz-tanker-fires-natural-gas-falls-10-percent-december-19-2026"
+          "summary": "All 26 participants in a Reuters survey expected China to hold its one-year loan prime rate at 3.00% and five-year rate at 3.50% on 21 Dec, a 19th straight month unchanged. The expected hold comes despite weak consumption, as thin bank margins and a weaker yuan limit easing room.",
+          "title": "China Is Expected to Hold Lending Rates for a 19th Month as Global Tightening Widens the Yield Gap",
+          "url": "https://www.yieldupdate.com/markets/china-expected-to-hold-lending-rates-19th-month-global-tightening-yield-gap",
+          "why": "Beijing is prioritising bank margins and currency stability over broad stimulus."
         },
         {
-          "title": "HKEX CEO: Chinese assets becoming a must-have for global investors",
-          "summary": "HKEX chief executive Bonnie Chan told Xinhua on 19 Dec that investing in China has become a must for global investors diversifying portfolios, citing strong international participation in Hong Kong IPOs. Dim sum bonds made up 38% of Hong Kong-listed bond issuance value in the first three quarters, overtaking US dollar bonds for the first time.",
-          "why": "RMB assets and Hong Kong listings are gaining share in global allocation.",
-          "url": "https://www.chinadailyasia.com/hk/article/644506"
+          "summary": "Schroders CEO Richard Oldfield told The Business Times, in an interview published 21 Dec, that private markets are a huge opportunity for diversified returns alongside public markets. Schroders and Nuveen are launching a US$400 billion combined public-private platform and expanding Singapore as a regional wealth hub.",
+          "title": "Public markets aren't dead, but portfolios need private assets to grow: Schroders CEO",
+          "url": "https://www.businesstimes.com.sg/wealth/wealth-investing/public-markets-arent-dead-portfolios-need-private-assets-grow-schroders-ceo",
+          "why": "Singapore's family-office and wealth market is a target for private-asset growth."
         }
       ]
     },
@@ -118,34 +109,34 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
-          "summary": "Romania's president said on 19 Dec there was 'absolutely no doubt' Russian drones from Crimea struck three merchant ships near Sulina on 18 Dec, leaving one tanker ablaze and its captain missing. Romanian F-16s later shot down another drone over the Black Sea; 18 ships have been hit off Romania and Bulgaria since October.",
-          "why": "Drone attacks in NATO waters are escalating the Black Sea hybrid-war risk.",
-          "url": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316"
+          "summary": "Ukraine's General Staff said forces struck the Crimean Bridge railway section overnight into 20 Dec with more than 20 hits, including FP-5 Flamingo missiles at the arch junction, rendering it unusable and halting transport to occupied Crimea. Russian Pantsir and S-400 air defences were also reported hit; Crimea's Russian-appointed head said over 200 drones and missiles were launched.",
+          "title": "Ukraine Strikes Crimean Bridge Railway, Uses Flamingo Missiles",
+          "url": "https://www.kyivpost.com/post/93505",
+          "why": "Cutting the Kerch rail link pressures Russian logistics into Crimea and southern Ukraine."
         },
         {
-          "title": "Ukraine's air defences destroy 126 Russian drones in overnight attack involving ballistic missiles",
-          "summary": "Russia launched three ballistic missiles and 155 drones, 127 of them jet-powered Shaheds, overnight on 18-19 Dec, Ukraine's Air Force said. Air defences destroyed or jammed 126 drones, with hits at 14 locations and debris at 12; regional officials reported eight killed and at least 39 injured across Ukraine over the past day.",
-          "why": "Jet-powered Shaheds and decoys are increasing the volume and speed of Russian strike packages.",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068467/"
+          "summary": "The US Senate on 20 Dec failed 56-42 to advance the roughly US$1 trillion National Defense Authorization Act, short of the 60 votes needed and ending for now a 65-year streak of passage. Democrats opposed it while seeking limits on offensive military action against Iran, preferring to tackle the bill under their incoming majorities.",
+          "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+          "why": "A must-pass Pentagon policy bill is frozen, shifting leverage to the incoming Congress."
         },
         {
-          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "summary": "Hamas official Bassem Naim on 19 Dec accused Israeli PM Gadi Eisenkot of disregarding the ceasefire after he said Israeli forces would remain in Gaza for a very long time until Hamas and Islamic Jihad are dismantled. Israeli strikes that day killed at least six Palestinians, including three family members, health officials said; Israel said it struck a Hamas operative.",
-          "why": "The truce is fraying as Israel rules out early withdrawal and Hamas refuses disarmament.",
-          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071"
+          "summary": "A drone struck the Marshall Islands-flagged tanker SHT2 in Iraqi waters on 20 Dec, briefly halting crude pumping at Basra, while Iran's Revolutionary Guards said two tankers exploded and caught fire after striking naval mines in the Strait of Hormuz. The mine claim was not independently confirmed, and experts said damage patterns were more consistent with drone or missile attacks.",
+          "title": "Oil Tankers Hit By Drone In Iraq's Basra As Ship Attacks Intensify Near Strait Of Hormuz",
+          "url": "https://www.timesnownews.com/world/middle-east/oil-tankers-hit-by-drone-in-iraqs-basra-as-ship-attacks-intensify-near-strait-of-hormuz-article-156704654",
+          "why": "Attacks are now interrupting Iraqi exports directly, not only Hormuz transit."
         },
         {
-          "title": "China unveils reusable drone interceptor to counter swarm attacks, cut air defence costs",
-          "summary": "AVIC released details of the PLFR-1, a jet-powered reusable interceptor launched from ground tubes that can scout uncertain threats, strike small and medium drones, low-cost cruise missiles, helicopters and Bayraktar TB2s, then return for reuse. Price, speed, range, flight-test status and PLA orders were not disclosed.",
-          "why": "Reusable interceptors aim to fix the cost-exchange problem against drone swarms.",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/china-unveils-reusable-drone-interceptor-to-counter-swarm-attacks-cut-air-defence-costs"
+          "summary": "Colombia asked Ukraine for help developing a national anti-drone shield and explored domestic production of Ukrainian counter-drone technology, after Presidents Abelardo de la Espriella and Volodymyr Zelensky spoke on 18 Dec, reported 20 Dec. Armed groups' explosive drones have surged in Colombia, including a failed attack the president said targeted his helicopter.",
+          "title": "Colombia seeks Ukraine's help in developing national anti-drone shield",
+          "url": "https://www.ukrinform.net/rubric-polytics/4197101-colombia-seeks-ukraines-help-in-developing-national-antidrone-shield-media.html",
+          "why": "Ukraine's battlefield counter-drone expertise is becoming an exportable security product."
         },
         {
-          "title": "Estonia completes construction of defense infrastructure along Russian border",
-          "summary": "Estonia completed its decade-long eastern border project on 18-19 Dec, spending €167 million since 2015 on 105km of patrol roads, 91km of fencing, six bridges and 26 surveillance positions, with a new Luhamaa command centre. Further work will focus on surveillance and counter-drone detection; crossings to Russia have been shut since 1 Dec.",
-          "why": "NATO's Baltic frontier is shifting from fences to sensor and counter-drone layers.",
-          "url": "https://en.apa.az/europe/estonia-completes-construction-of-defense-infrastructure-along-russian-border-543209"
+          "summary": "Raytheon awarded GM Defense a subcontract to fabricate precision components for Tomahawk cruise missiles, announced 18 Dec and reported 20 Dec, supporting a seven-year US$22.9 billion contract to accelerate production. The subcontract value and specific components were not disclosed; the wider programme aims to lift output toward over 1,000 missiles a year.",
+          "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+          "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+          "why": "Automotive mass-manufacturing capacity is being pulled into constrained missile supply chains."
         }
       ]
     },
@@ -153,36 +144,45 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-          "summary": "CITA Lab, a fictitious blockchain firm that claimed to be Singapore-based, was used to lure a Binance engineer into downloading malware during a fake job interview before the US$6.3 billion heist, Bloomberg reporting cited on 19 Dec said. The FBI identified CITA Lab as a North Korean TraderTraitor front; its listed Singapore entity does not appear in the company registry.",
-          "why": "Fake-company recruitment is a proven route into crypto firms, with a Singapore front as cover.",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html"
+          "summary": "Malaysia's armed forces recorded nearly 200,000 attempted cyberattacks on its systems this year, about 20% more than last year, the Defence Cyber and Electromagnetic Command chief told the New Straits Times in reporting published 21 Dec. The command resolved close to 200 attacks within 24 hours, ahead of Malaysia raising its National Cyber Threat Level from 24 Dec.",
+          "title": "Military armed for cyber war amid 200,000 attacks",
+          "url": "https://www.nst.com.my/news/nation/2026/12/1603145/military-armed-cyber-war-amid-200000-attacks",
+          "why": "A close neighbour is treating AI-enabled cyberattack volume as a national-security emergency."
         },
         {
-          "title": "The Orlen and Tauron Cyberattacks",
-          "summary": "Poland's deputy digital affairs minister said on 19 Dec the Orlen and Tauron attacks were unrelated with different goals: Tauron attackers encrypted data and demanded ransom, while at Orlen the aim was maximum damage. Orlen's Polish systems and all 30 Lithuanian stations were back by 19 Dec, though Slovak stations were still reported closed and attribution remains unconfirmed.",
-          "why": "Simultaneous energy attacks can be separate operations, complicating attribution and response.",
-          "url": "https://trustycrouton.com/blog/orlen-tauron-cyberattacks/"
+          "summary": "Australia's Department of Home Affairs said on 20 Dec it was responding to a cyberattack on some non-core online services and took some forms and portals offline as a precaution. It is the latest in a wave affecting over 90 Australian organisations in December, which the prime minister said was being investigated for criminal links.",
+          "title": "Cyberattack hits online services at Australia's Home Affairs Department",
+          "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+          "why": "The department responsible for cyber policy itself was disrupted amid a national wave."
         },
         {
-          "title": "Belgian intelligence finds spyware targeting two Politico journalists",
-          "summary": "Belgian intelligence found sophisticated spyware on two Politico journalists' phones, with high confidence one connected to a surveillance server on 3 Mar, the day of a WhatsApp call with an EU official on Hungary and Ukraine that was later leaked to YouTube. Investigators did not identify the actor, suggesting an authoritarian state or wealthy individual.",
-          "why": "Commercial spyware is being used to monitor EU political decision-making through journalists.",
-          "url": "https://ua.news/en/dovkolo-svitu/belgiiska-rozvidka-viiavila-shpigunske-pz-proti-dvokh-zhurnalistiv-vidannia-politico-anadolu"
+          "summary": "The Washington Times reported on 20 Dec that China's information campaign targets Taiwan's trust in the United States, amid a dispute over Beijing's claim that President Trump told Xi Jinping he did not support the Taiwan leader's views and actions. US officials disputed that account and said policy was unchanged; Taipei called Beijing's version information manipulation.",
+          "title": "China's information war targets Taiwan's trust in America",
+          "url": "https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/",
+          "why": "Competing readouts of leader meetings are themselves an influence-operations battleground."
         },
         {
-          "title": "Kremlin Cyber Unit Linked to Destructive Attacks on Western Energy Infrastructure",
-          "summary": "Russia's FSB Center 16 has shifted from espionage to destructive attacks on Western energy infrastructure, the New York Times reported on 18 Dec, citing Poland's December 2025 wind and solar attacks and a June 2026 UK energy attack formally attributed on 14 Dec. Analysts described the operations as part of Moscow's escalation ladder.",
-          "why": "A signals-intelligence unit moving to sabotage raises the threshold for Western retaliation.",
-          "url": "https://www.kyivpost.com/post/93453"
+          "summary": "A cyberattack on servers operated by Libya's state-owned telecommunications company partially disrupted several government websites, authorities said on 20 Dec. The attack occurred on Saturday, triggered an emergency response, and the perpetrator and extent of disruption were unknown.",
+          "title": "Cyberattack disrupts Libyan state websites",
+          "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971",
+          "why": "State telecoms are a single point of failure for government digital services."
         },
         {
-          "title": "Slopaganda: The word That dominated Global Politics And Warfare In 2026",
-          "summary": "The Friday Times argued on 20 Dec that 'slopaganda' — low-quality AI-generated propaganda, Oxford's 2026 Word of the Year — dominated global politics and warfare in 2026. The term's usage rose sharply as cheap synthetic content flooded online influence operations.",
-          "why": "AI slop lowers the cost of influence operations and erodes trust in genuine content.",
-          "url": "https://www.thefridaytimes.com/20-Dec-2026/slopaganda-word-dominated-global-politics-warfare-2026"
+          "summary": "The Guardian reported on 19 Dec, still current in listings on 20 Dec, that AI-enabled hacking tools have left cybersecurity firms maxed out, with Sophos seeing 26 customers hit within 24 hours of a Microsoft flaw disclosure versus a typical one a day. Professionals warned autonomous tools turn a single attacker into an army of 100 and forecast a rough 2027.",
+          "title": "'Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "why": "Defender capacity, not just technology, is now the bottleneck against AI attacks."
         }
       ]
     }
+  ],
+  "date": "2026-12-21",
+  "display_date": "Monday, 21 December 2026",
+  "tldr": [
+    "Singapore: Singapore appointed a second panel of nuclear experts ahead of a 2027 IAEA readiness review, while IKEA Singapore disclosed a Yotpo vendor breach.",
+    "Technology: The US Senate passed tighter AI chip export controls, sending the package to the House for a vote today.",
+    "Finance & global markets: Asian stocks faced pressure from US chip curbs, with Brent at US$90 after a 6.2% weekly gain.",
+    "Defence & military: Ukraine said strikes halted transport over the Crimean Bridge, and the US Senate failed to advance its defence bill.",
+    "Information warfare & information operations: Malaysia reported nearly 200,000 attempted cyberattacks on its armed forces this year, up about 20%."
   ]
 }
