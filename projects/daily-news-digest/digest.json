@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-24",
-  "display_date": "Thursday, 24 December 2026",
+  "date": "2026-12-25",
+  "display_date": "Friday, 25 December 2026",
   "tldr": [
-    "Singapore: Police shot dead a rogue bus driver after a two-hour expressway chase that damaged 45 vehicles and injured 21 people.",
-    "Technology: Sam Altman proposed a US federal AI agency that could eventually cap how smart AI is allowed to become.",
-    "Finance & global markets: The US and China extended their trade truce by six months to 10 July 2027 as Wall Street rallied and oil dipped.",
-    "Defence & military: A 48-hour Russia-Ukraine Christmas ceasefire began hours after heavy Russian strikes killed at least a dozen people.",
-    "Information warfare & information operations: Cloudflare says AI-driven cyberattack response calls jumped 3,000% in December, as Singapore experts urged fuller use of existing cyber laws."
+    "Singapore: A suspected AI-assisted hack accessed personal data of about 1.1 million people in NHG Health's customer system, disclosed on 24 Dec.",
+    "Technology: President Trump said he will sign Congress's bill tightening advanced AI-chip exports to China, despite warning it could cause problems.",
+    "Finance & global markets: Wall Street closed higher in a shortened Christmas Eve session as the US-China trade truce extension lifted risk appetite.",
+    "Defence & military: Russia and Ukraine accused each other of violating their 48-hour Christmas ceasefire, though long-range strikes paused.",
+    "Information warfare & information operations: The Pentagon's new cyber strategy will hire vetted firms to help execute cyber operations under department oversight."
   ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "Rogue bus driver on CTE dies after being shot by police; at least 45 vehicles damaged, 21 people injured",
-          "summary": "A 40-year-old private bus driver died after police shot him on the night of 23 Dec following a roughly two-hour chase across several expressways, during which he rammed multiple vehicles. At least 45 vehicles were damaged and 21 people were taken to hospital with non-life-threatening injuries; police said he had a history of mental illness, acted alone, and there is no evidence it was terror-related.",
-          "why": "A rare fatal police shooting in Singapore, with the firearms discharge now under investigation.",
-          "url": "https://www.straitstimes.com/singapore/courts-crime/driver-of-bus-that-barrelled-down-bke-dies-after-being-shot-45-vehicles-damaged-21-injured"
+          "title": "NHG Health cyberbreach exposes 1.1m personal records",
+          "summary": "Personal information of about 1.1 million people — names, contact details, NRIC numbers, age and chronic-disease administrative codes — was accessed in NHG Health's customer relationship management system on three occasions in August-September, NHG Health and Synapxe said on 24 Dec. The intrusion, via an internet-facing feedback survey app and a misused session key, was detected on 22 Dec; medical records and banking details were not accessed, and Health Minister Ong Ye Kung said there was no evidence data was downloaded or exfiltrated and no ransom demand, suggesting an opportunistic attack using AI tools.",
+          "why": "It is one of Singapore's largest healthcare data exposures and lands a day after the national cyber threat alert was raised.",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system"
         },
         {
-          "title": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
-          "summary": "Singapore raised its National Cyber Threat Alert Level to a heightened state from 21 Dec, announced 23 Dec, after reported cyber incidents from September to mid-November averaged triple the January-August rate. CSA chief Gwenda Fong urged boards to review defences now, and the PDPC said it will step up enforcement against organisations that fail to protect personal data.",
-          "why": "The heightened alert follows breaches including Changi Airport Group's loss of about 1.7 million passengers' passport details.",
-          "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+          "summary": "Singapore will charge Megaspeed International on Monday 28 Dec with two offences linked to handling criminal proceeds, court records showed on 24 Dec. The charges, under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, carry a fine of up to S$1 million per charge or twice the value of the proceeds; a government inspector is also examining Megaspeed and three linked firms over suspected diversion of advanced Nvidia chips to China.",
+          "why": "Singapore is moving from investigation to criminal charges in the chip-diversion case that has strained US-China tech ties.",
+          "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
         },
         {
-          "title": "Category B COE premiums plunge 30% in last bidding exercise of 2026; prices fall across most categories",
-          "summary": "In the final COE exercise of 2026 on 23 Dec, Category B premiums plunged 30.2% to S$90,001, their lowest since January 2024, while Category A fell 10.7% to S$115,001. LTA attributed the broad fall, except motorcycles, to reduced holiday-period demand.",
-          "why": "Big-car COEs are now S$25,000 cheaper than small-car COEs, a sharp reversal that could move used-car prices.",
-          "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026"
+          "title": "S'porean jailed for fighting in Russia-Ukraine war first to be charged under Section 125 of Penal Code",
+          "summary": "Donovan Liaw Wei Heng, 24, sentenced on 17 Dec to three years and six months' jail for desertion and abetting the waging of war against a power at peace with Singapore, is the first person charged under Section 125 of the Penal Code, the Ministry of Home Affairs said on 24 Dec. Liaw left Singapore in September 2022, served as a medic with Ukrainian forces, and was assessed not to pose an imminent national-security threat warranting Internal Security Act detention.",
+          "why": "The case sets the legal precedent for Singaporeans who join foreign wars.",
+          "url": "https://redhot.sg/s-porean-jailed-for-fighting-in-russia-ukraine-war-first-to-be-charged-under-section-125-of-penal-co-753744.html"
         },
         {
-          "title": "Singapore's core inflation rises to 1.9% in November",
-          "summary": "Core inflation rose to 1.9% year on year in November from 1.5% in October, and headline inflation climbed to 2.3%, official figures released 23 Dec showed. MAS and METI narrowed the 2026 core inflation forecast to 1.7% and kept 2027 forecasts at 1.5-2.5% for both measures.",
-          "why": "Inflation is firming again into early 2027, mainly on services, food and private transport.",
-          "url": "https://www.channelnewsasia.com/singapore/inflation-november-transport-services-food-6733446"
+          "title": "Motorcyclist dies after accident with tipper truck in Tampines",
+          "summary": "A 44-year-old man died on 23 Dec after an accident involving his motorcycle and a tipper truck in Tampines Avenue 10 towards Bartley Road East, police and SCDF said in reports on 24 Dec. SCDF extinguished a fire involving the motorcycle and pronounced the man dead at the scene; investigations are ongoing.",
+          "why": "Road deaths continue a three-year upward trend in accidents and casualties reported in the first half of 2026.",
+          "url": "https://www.straitstimes.com/singapore/motorcyclist-dies-after-accident-with-tipper-truck-in-tampines"
         },
         {
-          "title": "Singapore passport holders must submit Malaysia Digital Arrival Card from Jan 1",
-          "summary": "From 1 Jan 2027, Singapore passport holders entering Malaysia through Bangunan Sultan Iskandar or any other designated checkpoint must submit the Malaysia Digital Arrival Card within three days before arrival, Malaysia's border agency said on 23 Dec. The updated card adds a health declaration and is filed via the MyNIISe app or NIISe portal.",
-          "why": "Singaporeans lose their MDAC exemption, changing every Causeway and Malaysia trip from New Year.",
-          "url": "https://www.straitstimes.com/singapore/singapore-passport-holders-must-submit-malaysia-digital-arrival-card-from-jan-1"
+          "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
+          "summary": "Reverend Father Marcus Chew, 31, ordained in June and serving at the Church of the Holy Spirit in Upper Thomson, marked his first Christmas as Singapore's youngest Catholic priest, CNA reported on 25 Dec. He spent much of his 20s in seminary after a teenage encounter he describes as his calling, and now oversees 13 ministries while urging parishioners not to let Christmas become purely commercial.",
+          "why": "A Christmas Day profile of a young Singaporean choosing a vocation few of his generation take up.",
+          "url": "https://www.channelnewsasia.com/singapore/father-marcus-chew-christmas-youngest-catholic-priest-6735931"
         }
       ]
     },
@@ -48,34 +48,34 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
-          "summary": "OpenAI CEO Sam Altman proposed on 23 Dec a US federal agency focused only on the most capable AI labs and systems capable of catastrophic harm, with common capability limits and safety-case requirements. He said it would eventually have to limit how smart AI can be relative to people.",
-          "why": "The frontier labs are now asking Washington for binding limits, not just voluntary pledges.",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          "title": "Trump says he'll sign bill restricting export of advanced chips",
+          "summary": "President Donald Trump said on 24 Dec he will sign Congress's unanimously passed bill restricting exports of advanced AI chips to China and other adversaries, despite concerns it could hurt US-China relations and the American economy. The law tightens licensing, requires location-based anti-smuggling mechanisms, and compels allies such as the Netherlands and Japan to curb chipmaking-equipment sales to China; Beijing warned of countermeasures.",
+          "why": "Export controls are hardening into law even as Washington extends its trade truce with Beijing.",
+          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill?cid=external-feeds_iluminar_meta"
         },
         {
-          "title": "SK hynix to invest US$10 bln in AI, semiconductor fund",
-          "summary": "SK hynix said on 24 Dec it will contribute US$10 billion (about 13.4 trillion won) in cash, in quarterly instalments through 2027, to an external AI and semiconductor investment fund. Its board approved the plan on 23 Dec; the amount and period may still change.",
-          "why": "Memory-chip profits are being recycled into bets on the next AI companies, not just fabs.",
-          "url": "https://en.yna.co.kr/view/AEN20261224000800320"
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "summary": "An Amsterdam court on 24 Dec ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling their discreet design and ineffective recording light enable widespread covert filming. Meta is also barred from processing Dutch residents' recordings or using them to train AI, facing penalties of €100,000 a day from 18 Jan capped at €10 million; Meta said it will appeal.",
+          "why": "The first nationwide sales ban of its kind sets a privacy precedent for camera wearables in Europe.",
+          "url": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
         },
         {
-          "title": "China fines two Japanese firms over gallium exports",
-          "summary": "China's commerce ministry said on 23 Dec it fined Shin-Etsu (Changting) Technology about 445 million yuan and Ganzhou Santoku Rare Earth Industries 73.55 million yuan for exporting large quantities of gallium without permits, confiscating illicit gains. Beijing said the cases target only the firms involved.",
-          "why": "Gallium is vital for semiconductors and military tech, so enforcement is a live supply-chain risk.",
-          "url": "https://www.reuters.com/markets/commodities/china-fines-two-japanese-firms-over-gallium-exports-2026-12-23/"
+          "title": "Apple patches exploited iOS MobileBackup zero-day in 27.3.1",
+          "summary": "Apple's iOS 27.3.1, released 21 Dec, patches CVE-2026-145459, a MobileBackup flaw that could let a crafted SQLite database execute code and which Apple says may have been exploited in an extremely sophisticated attack on specific targeted individuals. The bug, reported by OpenAI's Maddie Stone and Citizen Lab's Bill Marczak, was added to CISA's Known Exploited Vulnerabilities catalog with a 25 Dec federal patch deadline.",
+          "why": "Citizen Lab involvement points to mercenary-spyware-style targeting, so updating is urgent for at-risk users.",
+          "url": "https://aiweekly.co/alerts/apple-patches-exploited-ios-mobilebackup-zero-day-in-2731"
         },
         {
-          "title": "SK Telecom, Singtel publish joint white paper, agree to extend network, AI partnership until 2029",
-          "summary": "SK Telecom and Singtel said on 23 Dec they will extend their next-generation network partnership by three years to 2029, covering autonomous networks, cybersecurity and new services, and published a joint 6G white paper. They will jointly test autonomous networks on SK Telecom's infrastructure.",
-          "why": "Singapore is co-writing 6G direction with Korea, including AI-run and satellite-linked networks.",
-          "url": "https://m-en.yna.co.kr/view/AEN20261223002800320"
+          "title": "Tesla makes its first Cybercab delivery to an external customer",
+          "summary": "Tesla delivered its first Cybercab to a private customer, Matt Holm of Austin, Texas, who posted video of the steering-wheel-free two-seater driving itself to his home, Elon Musk confirmed on 23-24 Dec. The car sells to select buyers for US$29,990 plus a US$299 monthly autonomy subscription, works only in geofenced robotaxi areas, and remains under a US federal safety investigation.",
+          "why": "A driverless car with no controls is now in private hands before regulators have ruled on its safety certification.",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
         },
         {
-          "title": "SpaceX achieves first full recovery of an orbital launch vehicle with Starship Flight 16",
-          "summary": "SpaceX recovered both the Super Heavy booster and the Starship upper stage from Flight 16, launched 21 Dec, with the ship caught by the launch tower on 22 Dec after deploying 24 Starlink V3 satellites. It was the first full recovery of an orbital launch system, reported 23 Dec.",
-          "why": "Full reusability is the step that could sharply cut launch costs if both stages refly.",
-          "url": "https://www.thehindubusinessline.com/news/science/spacex-achieves-first-full-recovery-of-an-orbital-launch-vehicle-with-starship-flight-16/article71846825.ece"
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "summary": "SpaceX acknowledged on 23 Dec that it imposed speed limits on Starlink in Ukraine in October after suspecting unauthorised drone use of connections supplied under a US Air Force contract, capping speeds at 80 mph before lifting the limit in Ukrainian-controlled territory. Ukraine disputes that drone use was unauthorised, and Democratic lawmakers who take control of Congress in January have signalled investigations.",
+          "why": "A private company's switch can shape a war — and Congress now wants answers on who decided.",
+          "url": "https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581"
         }
       ]
     },
@@ -83,34 +83,34 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "US and China agree on 6-month extension of Busan trade pact",
-          "summary": "The US and China agreed to extend the Busan trade agreement by six months to 10 July 2027, Treasury Secretary Scott Bessent said on 23 Dec, freezing tariff levels past the January expiry. It comes as President Trump weighs signing Congress's tougher AI-chip export curbs on China.",
-          "why": "The truce buys six months of tariff calm while the chip fight escalates separately.",
-          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+          "title": "US stocks close higher as tech recovery rolls on: Markets Wrap",
+          "summary": "The S&P 500 rose 0.7% on 24 Dec to its highest in nearly six weeks, the Nasdaq 100 gained 0.5% and the Dow 0.9% in a shortened Christmas Eve session, sealing a second straight weekly gain on the AI-stock rebound and the US-China trade truce extension. Bitcoin approached US$50,000, Brent crude slipped to around US$90 a barrel, and the 10-year Treasury yield held at 5.03%.",
+          "why": "Markets are ending the year in risk-on mode despite yields above 5% and sticky inflation.",
+          "url": "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270"
         },
         {
-          "title": "Wall Street gains, oil dips after US inflation report",
-          "summary": "US stocks rose on 23 Dec in a tech-led rally, with the S&P 500 up 0.8% to its highest since 3 Dec, the Nasdaq 100 up 1.2% and the Dow up 0.7%, as investors cheered the US-China truce extension. Brent crude dropped toward US$91 a barrel.",
-          "why": "Markets are pricing trade calm and easing oil even with hot US inflation.",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+          "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+          "summary": "Tokyo core consumer prices rose 3.1% year on year in December, up from 2.8% in November and just below the 3.2% forecast, data released on 25 Dec showed, with core-core inflation at 2.6%. The print, a leading gauge for national inflation, strengthens the case for further Bank of Japan rate hikes after its 18 Dec rise to 1.5%.",
+          "why": "Japanese inflation above 3% keeps global rate and yen-carry pressures alive into 2027.",
+          "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
         },
         {
-          "title": "Monthly US inflation slows as expected in November",
-          "summary": "US PCE inflation rose 0.1% in November and 3.8% year on year, while core PCE climbed 0.2% on the month and 3.4% year on year, up from 3.3% in October, data released 23 Dec showed. Core inflation is at a three-year high, well above the Fed's 2% target.",
-          "why": "Hotter core inflation strengthens the case for another Fed hike in January.",
-          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+          "title": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+          "summary": "Nissan is seeking investment from both Toyota and Honda as it enters engine-partnership talks with Toyota, prompting Honda to revisit capital ties with its former merger partner, Nikkei Asia reported on 25 Dec. Nissan shares jumped as much as 14-15% on 24 Dec on reports of revived Honda merger talks, though Toyota said it is not currently considering a capital alliance.",
+          "why": "Japan's car industry may consolidate around Toyota as Chinese rivals squeeze Nissan.",
+          "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up"
         },
         {
-          "title": "Takaichi unveils record Japan Budget, keeps borrowing in check",
-          "summary": "Japan's initial budget for the fiscal year from April will reach a record 151.7 trillion yen, up from 122.3 trillion yen, driven by debt-servicing and defence costs, Prime Minister Sanae Takaichi said on 23 Dec. New bond issuance will be 39.5 trillion yen, with tax revenue near a record 100 trillion yen.",
-          "why": "Japan is funding a defence and investment push while trying to keep bond markets calm.",
-          "url": "https://www.businesstimes.com.sg/international/takaichi-unveils-record-japan-budget-keeps-borrowing-check"
+          "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+          "summary": "Imperial Brands said on 24 Dec its board is minded to recommend a £30.2 billion (US$38.5 billion), £40-a-share cash offer from Altria and Japan Tobacco, their fifth and final proposal. Altria would take most of the business and Japan Tobacco the US arm, with a firm-offer deadline extended to 15 Jan; Imperial shares hit their highest since April 2017.",
+          "why": "It would be the tobacco industry's biggest consolidation in a decade.",
+          "url": "https://www.channelnewsasia.com/business/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-takeover-offer-6735721"
         },
         {
-          "title": "Arnault family to offer €426 per share for remaining Christian Dior stake",
-          "summary": "Bernard Arnault's family plans to offer €426 per share for the Christian Dior shares it does not own, Dior said on 23 Dec, simplifying control of LVMH. The combined entity would directly hold 49.76% of LVMH's capital and 65.55% of voting rights; the offer is to be filed in January 2027 with no squeeze-out.",
-          "why": "The restructuring locks in Arnault family control of the world's biggest luxury group.",
-          "url": "https://www.reuters.com/business/retail-consumer/arnault-family-offer-426-per-share-remaining-christian-dior-stake-2026-12-23/"
+          "title": "Dollar set for best year since 2015 as AI fever boosts US stocks to records",
+          "summary": "The US dollar is on track for its best year since 2015 as AI-driven gains pushed US stocks toward records and investors priced in further Federal Reserve rate hikes, Reuters reported on 24 Dec. The dollar index traded around 106, with the yen near 161.9 per dollar and US 10-year yields above 5%.",
+          "why": "A strong dollar and high yields are the flip side of the AI boom for Asian markets and currencies.",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
         }
       ]
     },
@@ -118,34 +118,34 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
-          "summary": "A 48-hour Russia-Ukraine Christmas ceasefire began late on 23 Dec, the first of three holiday pauses, hours after Russian missile and drone strikes killed at least a dozen people across Ukraine and knocked out power for about 330,000 in Kyiv. Both sides pledged to observe it, with Moscow threatening a large-scale response to violations.",
-          "why": "The truce is a test of whether short pauses can be rolled into a lasting ceasefire.",
-          "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta"
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "summary": "Russia and Ukraine accused each other on 24 Dec of violating their US-brokered 48-hour Christmas ceasefire, which took effect late on 23 Dec after a Russian barrage killed at least 17-20 people. President Zelensky said frontline drone and artillery attacks killed and wounded people but no long-range strikes were launched, while President Putin called violations minor; European leaders urged extending the pause to 8 Jan, which the Kremlin rejected.",
+          "why": "The truce's survival to Christmas night is a first test of holiday pauses as a path to a longer ceasefire.",
+          "url": "https://www.military.com/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
         },
         {
-          "title": "Finland shoots down flying object in latest security scare",
-          "summary": "A Finnish F/A-18 shot down a suspected missile or drone over central Finland on 23 Dec after it crossed from the east, in what the air force believes is Finland's first firing on a hostile target within its borders since World War II. There were no injuries, and the border guard is investigating a suspected airspace violation.",
-          "why": "A NATO member firing on an intruder shows how far Ukraine-war spillover risks have spread.",
-          "url": "https://www.channelnewsasia.com/world/finland-security-scare-flying-object-6734421"
+          "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+          "summary": "Bangladesh signed a government-to-government agreement on 24 Dec to buy Chinese J-10CE multirole fighters, reported to be 20 jets in a package estimated at US$2.3 billion including training, logistics and infrastructure. Dhaka did not disclose the number, price or delivery schedule; Bangladesh joins Pakistan and Uzbekistan as J-10CE operators.",
+          "why": "China is winning advanced-fighter exports in India's neighbourhood, deepening Dhaka-Beijing defence ties.",
+          "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports"
         },
         {
-          "title": "Drone restrictions introduced at over 150 UK defence sites",
-          "summary": "New drone restrictions took effect on 24 Dec at more than 150 UK defence sites, designated restricted airspace where guards can take out unauthorised drones without police support under the Armed Forces Act. MoD figures show security-related drone incidents rose from 126 in 2024 to 340 in the year to August.",
-          "why": "Britain is treating rogue drones over bases as a standing security threat, not a nuisance.",
-          "url": "https://www.bbc.com/news/articles/c39wwrknqlg8o"
+          "title": "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
+          "summary": "Turkey is set to start physically transferring its Russian-made S-400 missile defence systems to Indonesia, two people including a US official said on 24 Dec, with parts being packed for shipment. Ankara confirmed it has begun relinquishing the systems, a step required before Washington can lift sanctions and sell Turkey F-35 jets; Secretary of State Marco Rubio must still certify Turkey no longer possesses them.",
+          "why": "An S-400 moving to Southeast Asia reshapes regional air defence while unlocking Turkey's F-35 return.",
+          "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/"
         },
         {
-          "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
-          "summary": "Afghanistan's defence ministry said on 23 Dec its forces struck a facility in Pakistan's North Waziristan allegedly used by Pakistani intelligence and Islamic State militants, in retaliation for Pakistani airstrikes in Paktika that Kabul said killed at least 12 people. Reuters could not independently verify the casualty claims.",
-          "why": "Cross-border strikes are escalating into an open exchange between the neighbours.",
-          "url": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/"
+          "title": "Turkish Aerospace Industries flies new KAAN prototype (P1)",
+          "summary": "Turkish Aerospace flew KAAN-1, the second prototype of its KAAN fifth-generation fighter and the first meant to form the basis for serial production, on 24 Dec from Mürted Airfield near Ankara. Escorted by two F-16s, it reached 10,000 feet and 230 knots in a 15-minute sortie; five more prototypes are planned, with KAAN-2 aiming to fly in early 2027.",
+          "why": "Türkiye's stealth-fighter programme now has a production-standard test aircraft in the air.",
+          "url": "https://quwa.org/turkey/turkish-defence-news/tusas-flies-second-kaan-stealth-fighter-prototype/"
         },
         {
-          "title": "Myanmar leader declares two-day Christmas ceasefire",
-          "summary": "Myanmar's military-backed leader Min Aung Hlaing said the military will halt offensive operations from 24 to 26 Dec to let Christian communities celebrate Christmas, excluding self-defence actions. The opposition National Unity Government dismissed the announcement as untrustworthy while airstrikes continue.",
-          "why": "Even a short pause is contested, underlining how little trust either side has.",
-          "url": "https://news.rthk.hk/rthk/en/component/k2/1882647-20261224.htm"
+          "title": "China shows no sign of easing military pressure on Taiwan: Minister",
+          "summary": "Taiwan's defence minister Wellington Koo said on 24 Dec that China's grey-zone harassment and military intimidation show no sign of easing, after PLA joint combat readiness patrols around Taiwan for a second consecutive day. Taiwan detected 23 PLA aircraft sorties, six naval vessels and five official ships in the 24 hours to 6am on 24 Dec, with 19 aircraft crossing the median line into its air defence identification zone.",
+          "why": "Back-to-back readiness patrols keep cross-strait pressure at a high tempo through the holidays.",
+          "url": "https://focustaiwan.tw/politics/202612240015"
         }
       ]
     },
@@ -153,34 +153,34 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
-          "summary": "Experts said on 24 Dec that Singapore authorities should use existing data-protection powers more fully rather than pass new cyber laws, after CSA raised the threat alert and the PDPC promised stepped-up enforcement. Business groups warned excessive penalties could backfire on SMEs lacking resources to comply.",
-          "why": "The debate is whether deterrence or capability-building fixes Singapore's breach surge.",
-          "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016"
+          "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+          "summary": "The Pentagon released an unclassified summary of its 2026 Cyber Strategy on 24 Dec, its first since 2023, calling for cyber operations tied closer to other military functions and a 'Cyber Effects as a Service' model where pre-qualified companies carry out missions under department oversight. The strategy stresses AI as threat and tool, defending the homeland and deterring China, and makes no mention of Russia, Iran or North Korea.",
+          "why": "Washington is outsourcing parts of offensive and defensive cyber operations to vetted firms — with oversight questions to follow.",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/"
         },
         {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "summary": "Cloudflare said calls to its REACT incident-response team have risen 3,000% since 1 Dec as attackers, including nation-states targeting governments, use autonomous AI tools. AI-powered attacks are hitting weak staging, development and test sites first, TechCrunch reported on 23 Dec.",
-          "why": "Agentic hacking is compressing intrusion timelines from weeks to hours.",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          "title": "X suspends 28 accounts reported for spreading Storm-1516 fabricated stories",
+          "summary": "X suspended 28 accounts reported for spreading fabricated stories linked to Russia's Storm-1516 influence operation, researchers said on 24 Dec, after mapping 67 posts from 41 accounts across six disinformation stories published 1-19 Dec. The same accounts that shared a fake claim about Estonia stealing NATO funds also spread a fabricated coup story involving Spain and Ukraine's Azov Brigade; most located accounts were listed in South or West Asia.",
+          "why": "The takedown shows how a small account network recycles fabricated stories across targets.",
+          "url": "https://zpravobot.news/@kanarciVsiti/117843702702011517"
         },
         {
-          "title": "Malaysia's military on highest alert against cyberthreats amid heightened national security concerns",
-          "summary": "Malaysia raises its National Cyber Threat Level from Moderate to Caution on 24 Dec to protect critical services, with the armed forces on round-the-clock monitoring. The military recorded nearly 200,000 attempted cyberattacks on its systems this year, about 20% more than last year, amid growing AI use by attackers.",
-          "why": "Singapore and Malaysia are both raising cyber alert levels in the same week.",
-          "url": "https://www.channelnewsasia.com/asia/malaysia-cybersecurity-military-armed-forces-ai-threats-6728806"
+          "title": "Ukraine's Center for Countering Disinformation finds signs of coordinated Russian provocations in 55 Kyiv Telegram chats",
+          "summary": "Ukraine's Center for Countering Disinformation said on 24 Dec it checked 55 Kyiv Telegram chats from 22-24 Dec and found signs of coordinated Russian network activity, including bot-spread claims that electricity was being deliberately withheld and calls to block roads. The centre urged Ukrainians not to trust anonymous messages demanding action, and warned parents about recruitment of children via Telegram.",
+          "why": "Energy blackouts are being weaponised in local chats to provoke unrest during the ceasefire.",
+          "url": "https://maschtab.com/en/news/105465/"
         },
         {
-          "title": "Cyberattacks disrupt public services in Czech cities",
-          "summary": "Several Czech cities shut down web servers after cyberattacks exploiting a Microsoft software vulnerability disrupted municipal services, CTK reported on 23 Dec; five of ten cities that had not updated were hit and some data may have been compromised. It follows a 10 Dec attack on the Interior Ministry, with up to 70 military cyber specialists deployed to help.",
-          "why": "Unpatched local-government systems are becoming the soft target in Europe.",
-          "url": "http://chinaview.cn/20261223/5462e142cff44a908b8c81a8df6af121/c.html"
+          "title": "Russian disinformation networks feed fabricated stories into artificial intelligence chatbots",
+          "summary": "Russian-aligned outlets are planting fabricated stories into commercial AI chatbots, research group Dosimeter found, with a fake Macron-Burnham phone call travelling from pro-Kremlin media and the Pravda Network into chatbot answers, reported on 24 Dec. In Spain-focused testing, Kremlin-backed narratives appeared in up to 23% of chatbot responses generated from sham local news portals.",
+          "why": "Influence operations now target the AI layer people query, not just social feeds.",
+          "url": "https://the-gazette.eu/article/russian-disinformation-networks-feed-fabricated-stories-into-artificial-intellig-2f8k"
         },
         {
-          "title": "Report assesses The Grayzone as part of Russian influence network",
-          "summary": "A 90-page Crawlspace Analysis report published 23 Dec assesses The Grayzone and founder Max Blumenthal as part of a Russian influence network in the US from 2012-2026, citing staff links to Russian state media, use of hacked material allegedly stolen by FSB-linked hackers, and reprinting by an SVR-directed website. It classifies several Grayzone-linked figures as cultivated contacts, not formal agents.",
-          "why": "The report is a detailed case study in how influence outlets can be cultivated without formal direction.",
-          "url": "https://hwt.lv/signals/f7d8d1f0-edb4-4532-ad1b-2b461fbb4414"
+          "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+          "summary": "Russia summoned former UK defence secretary Sir Ben Wallace to a Moscow military court on 24 Dec on 'assisting terrorism' charges over his September 2025 Warsaw speech urging long-range weapons for Ukraine to make Crimea unviable. Wallace, who is banned from entering Russia, called the summons an intimidation tactic; Britain's Foreign Office condemned it as a politically motivated and groundless prosecution.",
+          "why": "Lawfare against Western officials is becoming a standing Russian pressure tool.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court"
         }
       ]
     }
