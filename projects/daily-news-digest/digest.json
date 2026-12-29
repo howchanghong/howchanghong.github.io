@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-28",
-  "display_date": "Monday, 28 December 2026",
+  "date": "2026-12-29",
+  "display_date": "Tuesday, 29 December 2026",
   "tldr": [
-    "Singapore: MAS is following up closely after Maybank Singapore said about 1,160 customers were hit by unauthorised activity and S$227,000 was transferred out.",
-    "Technology: Trump said he will not sign the US chip export-control bill but will let it become law, reversing his pledge to sign it.",
-    "Finance & global markets: US stock futures dipped as investors weighed tighter chip curbs on China, with oil slipping and Bitcoin just under US$50,000.",
-    "Defence & military: Ukraine said it struck a Russian missile-components plant using only its own missiles for the first time.",
-    "Information warfare & information operations: Southeast Asia leads today — Singapore police and CSA linked recent breaches to overseas AI hacking tools including ARTEX, and a Philippine raid exposed a deepfake FBI-impersonation scam hub."
+    "Singapore: Megaspeed was charged over alleged illegal transfer of 576 Nvidia-chip servers worth US$161.8 million, as MAS and banks respond to a sustained AI-driven cyberattack wave.",
+    "Technology: The US is removing Chinese memory maker CXMT from the Pentagon's Chinese military companies list, even as Washington tightens AI chip curbs on China.",
+    "Finance & global markets: Asian stocks were set to advance as Cuba-strike concerns faded, after Wall Street slipped and gold, oil and Bitcoin fell.",
+    "Defence & military: Cuba broke off diplomatic ties with the US after F-35 strikes on Havana, while Putin admitted a Russian Kh-101 missile violated Finland's airspace.",
+    "Information warfare & information operations: Southeast Asia leads — the Philippines' NBI summoned vloggers over fake Marcos stroke reports, and China's embassy rejected claims linking a 'fake Filipino' to an influence network."
   ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
-          "summary": "About 1,160 Maybank Singapore customers were affected by a cybersecurity incident on its Maybank2u SG web banking platform, with 138 experiencing unauthorised fund transfers totalling S$227,000, the bank said on 27 Dec; CNA updated the story on 28 Dec. Web banking has been restricted since 25 Dec, affected customers will be reimbursed, and MAS said it is following up closely on investigations, containment and remediation.",
-          "why": "A retail-bank breach with money actually moved out is the sharpest local test yet of the current cyber wave.",
-          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "summary": "Megaspeed International was charged on Monday with conspiring with Aperia International to illegally transfer 576 servers containing Nvidia H800 chips, valued at US$161.8 million, to Superphi; police say five individuals and seven companies have been charged in the wider case, adjourned to 22 Feb.",
+          "why": "Singapore is now prosecuting the company at the centre of alleged AI-chip diversion to China, not just investigating it.",
+          "url": "https://www.nation.com.pk/29-Dec-2026/singapore-prosecutors-charge-megaspeed-case-linked-nvidia-chips"
         },
         {
-          "title": "Nearly 19,000 HDB flats to hit MOP in 2027; many in Yishun, Tampines, Punggol",
-          "summary": "Analysts estimate 18,939 HDB flats across 28 projects in 11 towns will reach their five-year Minimum Occupation Period in 2027, up 40% from 13,480 in 2026, The Straits Times reported on 28 Dec. Yishun has the largest share at 3,638, followed by Tampines and Punggol, and analysts expect the larger supply to temper resale prices.",
-          "why": "A bumper MOP cohort could cool resale prices — or feed more million-dollar listings in places like Bidadari.",
-          "url": "https://www.straitstimes.com/singapore/housing/nearly-19000-hdb-flats-to-hit-mop-in-2027-many-in-yishun-tampines-punggol"
+          "title": "Singapore faces sustained wave of AI-driven cyberattacks: Academic",
+          "summary": "MAS said financial institutions have stepped up cybersecurity and payment systems remain resilient after the Maybank breach affecting about 1,160 customers, with S$227,000 transferred from 138 accounts; an SUTD academic warned AI tools have changed how attackers select targets in Singapore.",
+          "why": "The Maybank case is being framed as part of a sustained AI-driven campaign, raising the stakes for every local bank customer.",
+          "url": "https://www.zaobao.com.sg/en/finance/singapore/singapores-payment-systems-remain-resilient-cyberattacks-grow-scale-mas"
         },
         {
-          "title": "NUS finds way to strip cancer of its invisibility cloak, letting the immune system attack tumours",
-          "summary": "NUS researchers engineered biodegradable nanoparticles combining CRISPR/Cas9 gene editing with chemotherapy to knock out the CD73 gene and cut adenosine production that hides 'cold' tumours from immune cells, The Straits Times reported on 28 Dec. In melanoma laboratory tests, tumour growth was inhibited by 77.6%, versus 45.8% for chemotherapy-only nanoparticles; human trials still need further safety and efficacy work.",
-          "why": "It is a Singapore-led route to making immunotherapy work on cancers that currently evade it.",
-          "url": "https://www.straitstimes.com/singapore/health/nus-finds-way-to-strip-cancer-of-its-invisibility-cloak-letting-the-immune-system-attack-tumours"
+          "title": "StanChart restores online banking services in Singapore",
+          "summary": "Standard Chartered restored online and mobile banking in Singapore after log-in issues on Monday, saying investigations so far found the issue was not cybersecurity-related; some services were still listed as temporarily unavailable on Tuesday morning.",
+          "why": "A second December disruption at a major bank, days after Maybank, tests confidence even when the cause is not a hack.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/stanchart-restores-online-mobile-banking-services-singapore"
         },
         {
-          "title": "New year, new rules: What's ahead for Singapore workers and bosses in 2027",
-          "summary": "The Straits Times outlined workforce changes taking effect or expected in 2027, including higher CPF contribution rates for workers above 55 to 65 from 1 Jan, higher Employment Pass and S Pass qualifying salaries for new applications, an Employment Act review update in early 2027, and the Workplace Fairness Act expected to take effect at end-2027.",
-          "why": "The 1 Jan changes hit hiring costs and take-home pay immediately, while fairness rules reshape grievance handling later in the year.",
-          "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027"
+          "title": "Singapore Property Giant CapitaLand's Bid to Be Blackstone of Asia Falters",
+          "summary": "Bloomberg reported this morning that CapitaLand's ambition to become Asia's Blackstone is faltering.",
+          "why": "CapitaLand is a bellwether for Singapore's push into global real-estate asset management.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/singapore-property-giant-capitaland-s-bid-to-be-blackstone-of-asia-falters"
         }
       ]
     },
@@ -42,28 +42,28 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
-          "summary": "US President Donald Trump said on 27 Dec he would not sign the Export Controls Modernization Act of 2026, calling it damaging to US-China relations, but would let the Congress-passed legislation become law, CNA reported on 28 Dec. The bill tightens controls on advanced AI chips and chipmaking equipment for China and requires safeguards against diversion.",
-          "why": "Chip controls still tighten, but Trump's refusal to sign signals enforcement may be slower or narrower.",
-          "url": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721"
+          "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+          "summary": "The US Defense Department disclosed in a Federal Register notice on Monday that it is removing ChangXin Memory Technologies from its Chinese military companies list, citing an August appeals-court ruling on due process; removal is 'without prejudice' to relisting.",
+          "why": "A win for China's leading memory maker lands just as Washington tightens advanced AI chip curbs.",
+          "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
         },
         {
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-          "summary": "Google DeepMind said on 27 Dec it has begun rolling out safeguards on its latest Gemini models, Carbon and Neon, to prevent use of Gemini to break widely used cryptographic schemes, Reuters reported. Google will also make its prohibited-use policy more explicit, while defenders can still use Gemini for post-quantum migration and securing software.",
-          "why": "Frontier labs are now treating cryptanalysis help as a dual-use capability to fence off, not just a maths feature.",
-          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+          "title": "Claude Desktop had a hidden device check. How to see if yours ran, and remove it",
+          "summary": "Anthropic shipped an encrypted 'Umber Finch' module in Claude Desktop versions released 15–24 Dec that could inspect a computer when its server unlocked it; an engineer said it was an anti-fraud test, read no chats and is off, and 28 Dec versions no longer contain it.",
+          "why": "A hidden device-inspection module in a major AI assistant is a trust and privacy test for agent software.",
+          "url": "https://enjoy.dev/blog/claude-desktop-umber-finch/"
         },
         {
-          "title": "China Draft AI Law Goes to NPC Standing Committee Dec. 28-31",
-          "summary": "China's legislature opens a four-day session on 28 Dec to take up the State Council's draft artificial intelligence law, the country's first dedicated national AI statute, with the text still unpublished. Officials are expected to explain the draft when presenting it, and a public-comment version could follow around 31 Dec or in early January.",
-          "why": "The scope and penalties in China's first AI law will set compliance terms for every AI firm operating there.",
-          "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/"
+          "title": "Startup funding 2026: record $800B+, OpenAI $122B round",
+          "summary": "Crunchbase's year-end count, reported 28 Dec, puts global seed-through-growth startup funding well over US$800 billion in 2026, with AI companies taking more than US$600 billion — more than double the prior AI high.",
+          "why": "Capital concentration in AI is now the defining fact of the tech cycle heading into 2027.",
+          "url": "http://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase"
         },
         {
-          "title": "OpenAI says its AI has proved the full Birch and Swinnerton-Dyer conjecture",
-          "summary": "OpenAI merged eight manuscripts dated 25 Dec into its public maths repository on 27 Dec, claiming a proof of the full Birch and Swinnerton-Dyer conjecture — a Millennium Prize Problem — including the exact leading-coefficient formula, with Lean formalisations attached. The claim has not been peer reviewed or independently verified.",
-          "why": "If it holds, it is a landmark for AI maths; until checked, it is a claim, not a solved prize problem.",
-          "url": "https://agentwire.news/a/2026-12-27-openai-says-its-ai-has-proved-the-full-birch-and-swinnerton-dyer-conjecture"
+          "title": "White House pushes federal AI framework that could override state laws",
+          "summary": "Fox News reported a proposed federal AI framework that could override state laws and spark an oversight fight.",
+          "why": "US AI governance is shifting toward federal pre-emption, with global compliance implications.",
+          "url": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight"
         }
       ]
     },
@@ -71,28 +71,28 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
-          "summary": "US equity-index futures opened lower on 28 Dec after Trump said he would allow chip-export restrictions to become law, with S&P 500 futures down 0.3% and Nasdaq 100 futures down 0.4%, Bloomberg reported via Swissinfo. Brent held near US$91, WTI was below US$81, gold eased to about US$3,632 and Bitcoin traded just under US$50,000.",
-          "why": "Chip policy, not earnings, is setting the tone for the holiday-shortened final week of 2026.",
-          "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
+          "title": "Asian stocks set to advance as Cuba concerns fade",
+          "summary": "Asian equity futures for Japan, South Korea and Taiwan pointed to gains of at least 1% on Tuesday as investors looked past US strikes on Cuba; the yen slid to 162.91 per dollar, gold fell 1.2% below US$3,600, Brent slid to around US$90 and Bitcoin sank below US$50,000.",
+          "why": "Asia's first full reaction shows the Cuba shock fading in equities but not in currencies or crypto.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/asian-stocks-set-advance-cuba-concerns-fade"
         },
         {
-          "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-          "summary": "Bank of Japan policymakers debated the weak yen's inflationary impact at their December meeting, with one member warning that holding off on a rate hike entailed considerable risk, a summary of opinions showed on 28 Dec, CNA reported. The BOJ had raised rates to a 31-year high of 1.5% on 18 Dec and signalled further hikes were possible.",
-          "why": "Yen weakness is now an explicit argument inside the BOJ for tightening, which matters for regional currencies and funding costs.",
-          "url": "https://www.channelnewsasia.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-6738791"
+          "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+          "summary": "The S&P 500 lost 0.16% to 7,418.97 and the Nasdaq fell 0.37% on Monday as US strikes on Cuba and impending AI chip restrictions on China weighed on tech stocks in thin trading.",
+          "why": "Geopolitics and chip curbs together are capping the AI trade into year-end.",
+          "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301"
         },
         {
-          "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-          "summary": "Sumitomo Mitsui Financial Group plans to more than double its stake in India's Yes Bank to a majority 51% through SMBC, via an open offer for an additional 26%, Reuters reported on 27 Dec, citing people familiar with the matter. Nikkei put total investment at more than 1.3 trillion yen (about US$8 billion); Yes Bank's board meets on 30 Dec.",
-          "why": "It would be a rare foreign takeover of an Indian private lender and a major bet on India's banking growth.",
-          "url": "https://www.reuters.com/world/india/japans-smfg-plans-buy-indias-yes-bank-sources-say-2026-12-27/"
+          "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+          "summary": "Coinbase confirmed a deposit-processing bug exploited on Christmas Day let hackers siphon corporate cash, estimated at about US$86 million from on-chain analysis; customer funds were not impacted and shares fell 4% on Monday.",
+          "why": "The estimated haul exceeds Coinbase's quarterly operating income, reviving exchange-security questions.",
+          "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06"
         },
         {
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "summary": "Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan, Caixin reported on 26 Dec and The Straits Times carried on 27 Dec. Attackers exploited internal management systems, altered code and sent transfer orders to banks, with the latest wave on the night of 24 Dec.",
-          "why": "AI-assisted attacks have moved from data theft to directly instructing banks to move money.",
-          "url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+          "title": "UK Watchdog Warns Against Sharing Bank Details With AI Agents",
+          "summary": "A UK watchdog warned consumers against sharing bank details with AI agents, Google News reported this morning.",
+          "why": "Regulators are starting to draw lines around agentic finance before losses scale.",
+          "url": "https://www.globalbankingandfinance.com/uk-watchdog-tells-consumers-share-bank-details-ai-agents/"
         }
       ]
     },
@@ -100,28 +100,28 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "Ukraine says Russian factory hit with domestic ballistic missile",
-          "summary": "President Volodymyr Zelenskyy said on 27 Dec that Ukraine had for the first time struck a target inside Russia using only domestically built missiles, hitting the Elektrodetal plant in Bryansk region that makes components for Iskander and Kinzhal missiles, CNA reported on 28 Dec. FP-5, Neptune, Sapsan and FP-7 missiles were used in combination; AFP could not verify the claim.",
-          "why": "Indigenous ballistic missiles reduce Ukraine's dependence on Western permission for deep strikes.",
-          "url": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451"
+          "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+          "summary": "Cuba severed diplomatic relations with Washington after US airstrikes on a Havana naval shipyard that injured one person; Havana rejected Trump's claim the facility stored drones threatening the US and called for an emergency UN Security Council meeting.",
+          "why": "The first openly acknowledged US attack on Cuba in decades has become a full diplomatic rupture.",
+          "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
         },
         {
-          "title": "Preserving dialogue, advancing defence cooperation key tests for Singapore as 2027 ADMM chair",
-          "summary": "As Singapore takes over the ASEAN Defence Ministers' Meeting chair in 2027, analysts told CNA on 28 Dec that success will be measured less by new initiatives than by keeping dialogue and practical cooperation going amid sharper US-China competition and South China Sea confrontations. A proposed ASEAN-US defence framework is an early test of navigating competing interests.",
-          "why": "Singapore's chairmanship will be judged on whether ADMM-Plus still works when its members are pulling apart.",
-          "url": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271"
+          "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+          "summary": "Putin admitted on Monday a Russian Kh-101 cruise missile violated Finland's airspace on 23 Dec due to a technical malfunction, in a 45-minute call with President Stubb; Finland had shot the missile down, the first such NATO downing over its territory since the Ukraine invasion.",
+          "why": "A rare Russian admission lowers escalation risk but confirms NATO airspace was breached by a live cruise missile.",
+          "url": "https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201"
         },
         {
-          "title": "Iran to spend nearly 13% of public budget on defence amid war with US",
-          "summary": "Iran plans to devote 12.9% of its public budget to strengthening military capabilities next year, President Masoud Pezeshkian told parliament on 27 Dec, pledging round-the-clock missile and drone production despite war strain and restricted oil exports. The draft public budget is 110,162 trillion rials (about US$38 billion), more than double the 5% legal minimum for defence.",
-          "why": "Tehran is budgeting for a long war economy, prioritising missiles and drones over civilian spending.",
-          "url": "https://www.moneycontrol.com/world/iran-to-spend-nearly-13-of-public-budget-on-defence-amid-war-with-us-article-14112022.html/amp"
+          "title": "2 tankers struck off Oman in single day as Hormuz tensions escalate",
+          "summary": "Two tankers were struck by unidentified projectiles off Oman on Monday, one injuring a crew member, UKMTO reported early Tuesday, as Trump claimed the US has 'total control' of the Strait of Hormuz and warned Iran is in its 'final period'.",
+          "why": "Shipping through Hormuz remains under fire despite US claims of control — directly relevant to Singapore's energy lifeline.",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
         },
         {
-          "title": "Iraq appoints new navy and air defence commanders amid heightened security alert",
-          "summary": "Iraq appointed new commanders of its navy and air defence forces on 27 Dec, state media reported via Reuters, a day after Iraq raised security and military readiness to the highest level. The alert followed threats by Iran-backed Kataib Hezbollah against business partners of Prime Minister Ali al-Zaidi and a warning to residents near the US embassy in Baghdad to move away.",
-          "why": "Baghdad is reshuffling air and naval command while trying to avoid being pulled deeper into the Iran war.",
-          "url": "https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/"
+          "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+          "summary": "The Pentagon offered a US$300,000 prize for interceptors to destroy jet-powered drones, Defense News reported.",
+          "why": "Cheap counter-drone interceptors are now a priority capability after Shahed-type attacks.",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
         }
       ]
     },
@@ -129,28 +129,28 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: police, CSA",
-          "summary": "Singapore's police and Cyber Security Agency said on 27 Dec that the recent spate of data breaches against organisations in Singapore involved AI tools including Artex, believed deployed by suspects overseas, The Business Times reported. Police have identified individuals who may be linked to some attacks and sought help from foreign law enforcement; stolen personal data can make scams more convincing.",
-          "why": "Regional angle: Singapore is attributing a breach wave to overseas AI-agent hacking — an information-harm and impersonation risk, not just IT failure.",
-          "url": "https://www.businesstimes.com.sg/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa"
+          "title": "NBI Summons Vloggers Over Fake News On Marcos Stroke",
+          "summary": "The Philippines' National Bureau of Investigation summoned at least six vloggers over false reports about President Marcos' health, saying the posts may be coordinated inauthentic activity; some are believed to be in Dubai, Japan, China and the Netherlands, to appear on 5 Jan. Regional angle: Manila is treating health fake news as coordinated disinformation, not isolated posts.",
+          "why": "Southeast Asia's largest democracy is escalating enforcement against coordinated online disinformation.",
+          "url": "https://www.onenews.ph/articles/nbi-summons-vloggers-over-fake-news-on-marcos-stroke"
         },
         {
-          "title": "Philippine Agents Raid AI Deepfake Scam Hub Where Workers Posed as US Law Enforcement",
-          "summary": "Philippine investigators raided a suspected scam hub in Angeles City, Pampanga, rescuing 22 people and arresting six Taiwanese suspects, in a case reported on 27 Dec. Workers were allegedly forced to pose as US law enforcement using AI-generated faces and voices, fake badges and office sets to extort victims over fabricated criminal cases.",
-          "why": "Regional angle: a Southeast Asia scam centre using deepfake impersonation shows AI deception industrialised through trafficked labour.",
-          "url": "https://theaisafemode.com/articles/2026-12-27-philippines-raid-ai-deepfake-scam-hub-fake-us-law-enforcement/"
+          "title": "Chinese Embassy rejects claims linking ‘fake Filipino’ to alleged influence network",
+          "summary": "China's embassy in Manila dismissed intelligence documents linking arrested Chinese national Xiaohu Shi, who allegedly assumed a Filipino identity, to an alleged influence network facilitating Chinese students into Luzon since 2017; the AFP spokesperson called the response deflection. Regional angle: a direct foreign-interference dispute between China and the Philippines.",
+          "why": "Identity fraud as an influence vector is now an open China–Philippines security argument.",
+          "url": "https://bnc.bilyonaryo.com/chinese-embassy-rejects-claims-linking-fake-filipino-to-alleged-influence-network/news/"
         },
         {
-          "title": "Russia steps up organ trafficking disinformation about Ukraine",
-          "summary": "Russian propaganda outlets have stepped up a disinformation campaign alleging illegal organ trafficking in Ukraine, Ukraine's Centre for Countering Disinformation reported on 27 Dec, with State Duma members, occupation officials and propagandists spreading the claims. The narrative, pushed since 2014, aims to discredit Ukraine and frighten service members and their families.",
-          "why": "A recycled atrocity narrative is being reactivated to undermine trust in Ukrainian military medicine.",
-          "url": "https://en.lb.ua/news/2026/12/27/56446_russia_steps_up_disinformation.html"
+          "title": "SHORTWAVE RADIO RETURNS: IS CHINA PREPARING TO WIN THE NEXT GLOBAL INFORMATION WAR?",
+          "summary": "IBG News analysis asks whether China is preparing to use shortwave radio to win the next global information war.",
+          "why": "Old broadcast tech is being reconsidered as a resilient influence channel when platforms are contested.",
+          "url": "https://ibgnews.com/2026/12/28/shortwave-radio-returns-is-china-preparing-to-win-the-next-global-information-war/"
         },
         {
-          "title": "Fact check: Did you fall for these viral fakes in 2026?",
-          "summary": "DW Fact Check's year-in-review, carried by Dhaka Tribune on 27 Dec, found elections were major misinformation targets in 2026 and identified Matryoshka, a pro-Russia influence operation, as a persistent campaign producing fake videos and mock news pages copying real outlets' logos with AI voices. DW investigated more than 180 Matryoshka fakes aimed at German voters alone.",
-          "why": "Imitation of trusted outlets, plus 'slopaganda', is now the default playbook — verification capacity is the bottleneck.",
-          "url": "https://www.dhakatribune.com/world/428765/fact-check-did-you-fall-for-these-viral-fakes-in"
+          "title": "Disinformation in Poland: Risk Assessment, 27 Dec 2026",
+          "summary": "After an armed Russian Geran-5 drone exploded in eastern Poland, pro-Russian accounts within hours framed it as a Kyiv provocation; the assessment rates disinformation risk in Poland HIGH and rising.",
+          "why": "A live case of narrative pre-positioning around a kinetic incident on NATO's flank.",
+          "url": "https://www.gscentre.eu/post/disinformation-in-poland-risk-assessment-27-december-2026"
         }
       ]
     }
