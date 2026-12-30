@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-29",
-  "display_date": "Tuesday, 29 December 2026",
+  "date": "2026-12-30",
+  "display_date": "Wednesday, 30 December 2026",
   "tldr": [
-    "Singapore: Megaspeed was charged over alleged illegal transfer of 576 Nvidia-chip servers worth US$161.8 million, as MAS and banks respond to a sustained AI-driven cyberattack wave.",
-    "Technology: The US is removing Chinese memory maker CXMT from the Pentagon's Chinese military companies list, even as Washington tightens AI chip curbs on China.",
-    "Finance & global markets: Asian stocks were set to advance as Cuba-strike concerns faded, after Wall Street slipped and gold, oil and Bitcoin fell.",
-    "Defence & military: Cuba broke off diplomatic ties with the US after F-35 strikes on Havana, while Putin admitted a Russian Kh-101 missile violated Finland's airspace.",
-    "Information warfare & information operations: Southeast Asia leads — the Philippines' NBI summoned vloggers over fake Marcos stroke reports, and China's embassy rejected claims linking a 'fake Filipino' to an influence network."
+    "Singapore: MFA said Singapore is deeply concerned by US strikes on Cuba and opposes force in contravention of international law, as data breaches hit Singapore Pools (about 494,000 customers) and Action for AIDS.",
+    "Technology: Google said a hacker stole code from two Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in what experts call the first disclosed AI code theft from a major firm.",
+    "Finance & global markets: Wall Street fell for a second day with the 10-year Treasury yield above 5%, while Indonesia's rupiah hit a record low after a new 60% mining levy.",
+    "Defence & military: Britain and France refused to back US Cuba strikes at the UN, Russia and Ukraine prepared to exchange 1,400 prisoners on 30-31 Dec, and another tanker was struck in Hormuz.",
+    "Information warfare & information operations: Southeast Asia leads — Malaysia's Cybercrimes Act 2026, covering malicious deepfakes, takes effect 1 Jan; globally, Atlantic Council warned Russia's information war on Europe is escalating."
   ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-          "summary": "Megaspeed International was charged on Monday with conspiring with Aperia International to illegally transfer 576 servers containing Nvidia H800 chips, valued at US$161.8 million, to Superphi; police say five individuals and seven companies have been charged in the wider case, adjourned to 22 Feb.",
-          "why": "Singapore is now prosecuting the company at the centre of alleged AI-chip diversion to China, not just investigating it.",
-          "url": "https://www.nation.com.pk/29-Dec-2026/singapore-prosecutors-charge-megaspeed-case-linked-nvidia-chips"
+          "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
+          "summary": "MFA said on Tuesday (29 Dec) Singapore is deeply concerned by the US strikes on Havana, opposes the threat or use of force in contravention of international law and the UN Charter, and urged restraint and dialogue; no Singaporeans are e-registered in Cuba and travel there should be deferred.",
+          "why": "Singapore is publicly rebuking a close partner's use of force — a small-state defence of the rules-based order.",
+          "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176"
         },
         {
-          "title": "Singapore faces sustained wave of AI-driven cyberattacks: Academic",
-          "summary": "MAS said financial institutions have stepped up cybersecurity and payment systems remain resilient after the Maybank breach affecting about 1,160 customers, with S$227,000 transferred from 138 accounts; an SUTD academic warned AI tools have changed how attackers select targets in Singapore.",
-          "why": "The Maybank case is being framed as part of a sustained AI-driven campaign, raising the stakes for every local bank customer.",
-          "url": "https://www.zaobao.com.sg/en/finance/singapore/singapores-payment-systems-remain-resilient-cyberattacks-grow-scale-mas"
+          "title": "About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
+          "summary": "Singapore Pools said on Tuesday it detected on 26 Dec unauthorised access to its customer identity-verification system, exposing names, ID numbers, addresses, dates of birth and nationalities of about 494,000 people who verified at branches or by video; Singpass users were not affected and affected customers will be emailed today.",
+          "why": "Nearly half a million identity records in one breach, in a week of Singapore cyber incidents, raises impersonation and scam risk.",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
         },
         {
-          "title": "StanChart restores online banking services in Singapore",
-          "summary": "Standard Chartered restored online and mobile banking in Singapore after log-in issues on Monday, saying investigations so far found the issue was not cybersecurity-related; some services were still listed as temporarily unavailable on Tuesday morning.",
-          "why": "A second December disruption at a major bank, days after Maybank, tests confidence even when the cause is not a hack.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/stanchart-restores-online-mobile-banking-services-singapore"
+          "title": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
+          "summary": "Second Minister for Finance Jeffrey Siow, who entered politics in May 2025 and is also transport minister, will deliver the Budget statement on 12 Feb, MOF announced on Tuesday; analysts told CNA this morning it signals PM Lawrence Wong's confidence and tests Siow on a bigger stage, without yet deciding the next finance minister.",
+          "why": "Who delivers the Budget is a leadership signal — and 12 Feb sets fiscal priorities for FY2027.",
+          "url": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551"
         },
         {
-          "title": "Singapore Property Giant CapitaLand's Bid to Be Blackstone of Asia Falters",
-          "summary": "Bloomberg reported this morning that CapitaLand's ambition to become Asia's Blackstone is faltering.",
-          "why": "CapitaLand is a bellwether for Singapore's push into global real-estate asset management.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/singapore-property-giant-capitaland-s-bid-to-be-blackstone-of-asia-falters"
+          "title": "Action for AIDS Singapore reports data breach, ransom demand",
+          "summary": "AfA Singapore said on Tuesday it received an anonymous ransom email on Monday claiming data was extracted from its anonymous and mobile HIV testing registration system; a dark-web post on 27 Dec offered 16,853 booking records, reportedly including test results and sexual history, for US$2,000, and AfA has reported the matter to police, CDA and MOH while checking validity.",
+          "why": "Alleged exposure of HIV test data is among the most sensitive breaches possible, with extortion attached.",
+          "url": "https://www.straitstimes.com/singapore/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online"
         }
       ]
     },
@@ -42,28 +42,28 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-          "summary": "The US Defense Department disclosed in a Federal Register notice on Monday that it is removing ChangXin Memory Technologies from its Chinese military companies list, citing an August appeals-court ruling on due process; removal is 'without prejudice' to relisting.",
-          "why": "A win for China's leading memory maker lands just as Washington tightens advanced AI chip curbs.",
-          "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981"
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "summary": "Google said on Tuesday a hacker exploited a vulnerability involving an employee credential to enter a cloud testing environment on 24-25 Dec and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon; it filed an SEC material-cybersecurity disclosure, says no customer, user or training data was accessed, and experts call it the first disclosed AI code theft from a major Silicon Valley firm.",
+          "why": "Frontier AI model code is now a theft target — and Carbon is a cyber-capable model withheld from the public for safety.",
+          "url": "https://www.gmanetwork.com/news_b1zd3v/scitech/technology/1014083/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/story/?amp"
         },
         {
-          "title": "Claude Desktop had a hidden device check. How to see if yours ran, and remove it",
-          "summary": "Anthropic shipped an encrypted 'Umber Finch' module in Claude Desktop versions released 15–24 Dec that could inspect a computer when its server unlocked it; an engineer said it was an anti-fraud test, read no chats and is off, and 28 Dec versions no longer contain it.",
-          "why": "A hidden device-inspection module in a major AI assistant is a trust and privacy test for agent software.",
-          "url": "https://enjoy.dev/blog/claude-desktop-umber-finch/"
+          "title": "SpaceX seeks US approval for Lunarlink moon network",
+          "summary": "SpaceX filed with the FCC to launch Lunarlink, a 605-satellite constellation — 288 in lunar orbit and 317 in cislunar space — to provide high-capacity communications for the lunar surface and spacecraft travelling to the Moon, with waivers sought where Earth-orbit rules do not fit.",
+          "why": "SpaceX is trying to own the communications backbone for a permanent lunar presence before rivals license theirs.",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
         },
         {
-          "title": "Startup funding 2026: record $800B+, OpenAI $122B round",
-          "summary": "Crunchbase's year-end count, reported 28 Dec, puts global seed-through-growth startup funding well over US$800 billion in 2026, with AI companies taking more than US$600 billion — more than double the prior AI high.",
-          "why": "Capital concentration in AI is now the defining fact of the tech cycle heading into 2027.",
-          "url": "http://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase"
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "summary": "XPeng founder He Xiaopeng told TechCrunch he expects humanoid robotics to generate more profit than its car business within three to four years, with mass production of the IRON robot starting in January 2027, business customers first and 30-40 languages targeted by Q1 2027.",
+          "why": "A major EV maker is betting its profit future on humanoids, with production weeks away.",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         },
         {
-          "title": "White House pushes federal AI framework that could override state laws",
-          "summary": "Fox News reported a proposed federal AI framework that could override state laws and spark an oversight fight.",
-          "why": "US AI governance is shifting toward federal pre-emption, with global compliance implications.",
-          "url": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight"
+          "title": "Musk, Altman, Zuckerberg, Amodei to testify at House AI hearing",
+          "summary": "Elon Musk, Sam Altman, Mark Zuckerberg and Dario Amodei are to testify at a US House hearing on AI, NBC News reported this morning (headline as listed in Google News; publisher page not separately opened).",
+          "why": "The four most powerful AI executives facing Congress together signals a new phase of US AI oversight.",
+          "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
         }
       ]
     },
@@ -71,28 +71,28 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "Asian stocks set to advance as Cuba concerns fade",
-          "summary": "Asian equity futures for Japan, South Korea and Taiwan pointed to gains of at least 1% on Tuesday as investors looked past US strikes on Cuba; the yen slid to 162.91 per dollar, gold fell 1.2% below US$3,600, Brent slid to around US$90 and Bitcoin sank below US$50,000.",
-          "why": "Asia's first full reaction shows the Cuba shock fading in equities but not in currencies or crypto.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/asian-stocks-set-advance-cuba-concerns-fade"
+          "title": "U.S. stocks extend losses as chip shares slide",
+          "summary": "US stocks closed lower on Tuesday for a second session — S&P 500 down 0.34% to 7,393.40, Nasdaq down 0.61% to 24,936.33, Dow down 0.05% to 50,455.94 — as chip shares slid, Treasury yields rose for a ninth session with the 10-year above 5%, and Brent settled 0.87% lower at US$89.37 despite Hormuz tanker attacks.",
+          "why": "Yields above 5% plus chip-export curbs are capping the AI trade into year-end, ahead of Fed minutes.",
+          "url": "https://english.news.cn/20261230/9d1256900ed5450a988110b0e333472c/c.html"
         },
         {
-          "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
-          "summary": "The S&P 500 lost 0.16% to 7,418.97 and the Nasdaq fell 0.37% on Monday as US strikes on Cuba and impending AI chip restrictions on China weighed on tech stocks in thin trading.",
-          "why": "Geopolitics and chip curbs together are capping the AI trade into year-end.",
-          "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301"
+          "title": "Indonesian stocks tumble as new mining tax hits market, rupiah hits record low",
+          "summary": "Jakarta shares fell to a near two-week low on Tuesday after a finance ministry decree imposed an additional levy of 60% of total benefit on some miners, while the rupiah hit a record low of 18,487 per US dollar; foreign investors have pulled a record US$5.63 billion from Indonesian equities this year.",
+          "why": "Southeast Asia's largest economy faces a market rout and record-low currency — regional spillover risk for Singapore investors.",
+          "url": "https://www.zaobao.com.sg/en/finance/world/indonesian-stocks-fall-two-week-low-mining-tax-rupiah-hits-record-low"
         },
         {
-          "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-          "summary": "Coinbase confirmed a deposit-processing bug exploited on Christmas Day let hackers siphon corporate cash, estimated at about US$86 million from on-chain analysis; customer funds were not impacted and shares fell 4% on Monday.",
-          "why": "The estimated haul exceeds Coinbase's quarterly operating income, reviving exchange-security questions.",
-          "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06"
+          "title": "North Korea stole a record $6.95 billion in crypto in 2026; this one hack accounted for over 90%",
+          "summary": "South Korea's National Intelligence Service said on Tuesday North Korea stole a record 9.3 trillion won (US$6.95 billion) in virtual assets from overseas firms in 2026, with the October Binance heist of about US$6.3 billion accounting for roughly 91%; Pyongyang uses hacking to earn foreign currency and evade sanctions, NIS said.",
+          "why": "Crypto theft at this scale is state financing for weapons programmes, not ordinary crime.",
+          "url": "https://www.moneycontrol.com/news/business/north-korea-stole-a-record-6-95-billion-in-crypto-in-2026-this-one-hack-accounted-for-over-90-14112979.html/amp"
         },
         {
-          "title": "UK Watchdog Warns Against Sharing Bank Details With AI Agents",
-          "summary": "A UK watchdog warned consumers against sharing bank details with AI agents, Google News reported this morning.",
-          "why": "Regulators are starting to draw lines around agentic finance before losses scale.",
-          "url": "https://www.globalbankingandfinance.com/uk-watchdog-tells-consumers-share-bank-details-ai-agents/"
+          "title": "S. Korea to issue 219.8 tln won in state bonds in 2027",
+          "summary": "South Korea plans to issue 219.8 trillion won (US$165.3 billion) in state bonds in 2027, down 5.9 trillion won from the 2026 plan, with 55-60% sold in the first half, the finance ministry said on Tuesday.",
+          "why": "Seoul adding less new debt matters for Asian bond supply as US yields stay above 5%.",
+          "url": "https://en.yna.co.kr/view/AEN20261229005800320"
         }
       ]
     },
@@ -100,28 +100,34 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
-          "summary": "Cuba severed diplomatic relations with Washington after US airstrikes on a Havana naval shipyard that injured one person; Havana rejected Trump's claim the facility stored drones threatening the US and called for an emergency UN Security Council meeting.",
-          "why": "The first openly acknowledged US attack on Cuba in decades has become a full diplomatic rupture.",
-          "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
+          "title": "France, UK make rare break with NATO ally US over Cuba strikes at UN",
+          "summary": "Britain and France refused to support US strikes on Cuba at an emergency UN Security Council meeting on Tuesday, with London saying it had not seen evidence justifying the action in international law and Paris deploring a violation of international law; China and Russia condemned the attack and the council took no action.",
+          "why": "A transatlantic split over use of force, days after Singapore voiced the same legal concern.",
+          "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
         },
         {
-          "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
-          "summary": "Putin admitted on Monday a Russian Kh-101 cruise missile violated Finland's airspace on 23 Dec due to a technical malfunction, in a 45-minute call with President Stubb; Finland had shot the missile down, the first such NATO downing over its territory since the Ukraine invasion.",
-          "why": "A rare Russian admission lowers escalation risk but confirms NATO airspace was breached by a live cruise missile.",
-          "url": "https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201"
+          "title": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31",
+          "summary": "Russia and Ukraine will exchange 1,400 prisoners over today and tomorrow, 700 from each side in Belarus, completing a 3,400-prisoner swap agreed in Abu Dhabi — the largest in nearly five years of war — with a 48-hour New Year pause in fighting also planned.",
+          "why": "The swap is one of few concrete results of US-led peace efforts, even as Kyiv warns of a new Russian missile strike.",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811"
         },
         {
-          "title": "2 tankers struck off Oman in single day as Hormuz tensions escalate",
-          "summary": "Two tankers were struck by unidentified projectiles off Oman on Monday, one injuring a crew member, UKMTO reported early Tuesday, as Trump claimed the US has 'total control' of the Strait of Hormuz and warned Iran is in its 'final period'.",
-          "why": "Shipping through Hormuz remains under fire despite US claims of control — directly relevant to Singapore's energy lifeline.",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
+          "title": "Trump weighs renewed military operations against Iran as US and Israel coordinate strategy",
+          "summary": "Trump is weighing resuming major military operations against Iran in coming weeks, Axios reported citing two US sources, as VP JD Vance met Israeli national security adviser Nitzan Alon on Tuesday and Washington and Israel set up joint strategic talks on Iran; Tehran has not replied to a US proposal for direct talks without sanctions relief.",
+          "why": "A second US-Israel campaign against Iran would hit Hormuz shipping and energy prices again.",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-weighs-resuming-major-military-operations-against-iran-in-coming-weeks/article71870428.ece"
         },
         {
-          "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-          "summary": "The Pentagon offered a US$300,000 prize for interceptors to destroy jet-powered drones, Defense News reported.",
-          "why": "Cheap counter-drone interceptors are now a priority capability after Shahed-type attacks.",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+          "title": "Tanker Struck in Hormuz: UKMTO Warns of Rising Gulf Shipping Risks",
+          "summary": "An inbound tanker was struck by an unknown projectile in the Strait of Hormuz, UKMTO reported in an alert issued 12.30am Gulf time today (2030 UTC Tuesday); crew were safe with no environmental impact, in the latest of repeated December tanker incidents.",
+          "why": "Hormuz remains under fire despite US claims of control — directly relevant to Singapore's energy lifeline.",
+          "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+        },
+        {
+          "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+          "summary": "Bangladesh is turning to China for fighter jets to modernise its air force, Defense News reported overnight (headline as listed in Google News; publisher page not separately opened).",
+          "why": "Another Asian air force choosing Chinese fighters shifts regional procurement and influence balances.",
+          "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/"
         }
       ]
     },
@@ -129,28 +135,28 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "NBI Summons Vloggers Over Fake News On Marcos Stroke",
-          "summary": "The Philippines' National Bureau of Investigation summoned at least six vloggers over false reports about President Marcos' health, saying the posts may be coordinated inauthentic activity; some are believed to be in Dubai, Japan, China and the Netherlands, to appear on 5 Jan. Regional angle: Manila is treating health fake news as coordinated disinformation, not isolated posts.",
-          "why": "Southeast Asia's largest democracy is escalating enforcement against coordinated online disinformation.",
-          "url": "https://www.onenews.ph/articles/nbi-summons-vloggers-over-fake-news-on-marcos-stroke"
+          "title": "PMO: New cybercrime law with cross-border powers kicks in Jan 1",
+          "summary": "Malaysia's Cybercrimes Act 2026 takes effect 1 Jan 2027, replacing the Computer Crimes Act 1997, the Prime Minister's Office said on Tuesday; it covers offences including distribution of manipulated digital content and malicious deepfakes used to commit offences, with cross-border reach. Regional angle: an ASEAN state criminalising AI-enabled deception as information harm.",
+          "why": "Malaysia is setting a regional template for deepfake enforcement that Singapore watchers will compare with POFMA/FICA.",
+          "url": "https://www.malaymail.com/amp/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793"
         },
         {
-          "title": "Chinese Embassy rejects claims linking ‘fake Filipino’ to alleged influence network",
-          "summary": "China's embassy in Manila dismissed intelligence documents linking arrested Chinese national Xiaohu Shi, who allegedly assumed a Filipino identity, to an alleged influence network facilitating Chinese students into Luzon since 2017; the AFP spokesperson called the response deflection. Regional angle: a direct foreign-interference dispute between China and the Philippines.",
-          "why": "Identity fraud as an influence vector is now an open China–Philippines security argument.",
-          "url": "https://bnc.bilyonaryo.com/chinese-embassy-rejects-claims-linking-fake-filipino-to-alleged-influence-network/news/"
+          "title": "Europe must act to defend against Russia's escalating information war",
+          "summary": "Atlantic Council authors argued on Tuesday Russia budgeted US$1.8 billion on state media and propaganda in 2026, Kremlin-aligned networks have spread over 15 million articles in three years — increasingly poisoning AI answers — and Europe must build military and civilian information capabilities and communicate proactively in crises, citing a fabricated Macron-Burnham transcript.",
+          "why": "AI systems treating Kremlin content as credible is a new attack surface for every democracy, including in Asia.",
+          "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/"
         },
         {
-          "title": "SHORTWAVE RADIO RETURNS: IS CHINA PREPARING TO WIN THE NEXT GLOBAL INFORMATION WAR?",
-          "summary": "IBG News analysis asks whether China is preparing to use shortwave radio to win the next global information war.",
-          "why": "Old broadcast tech is being reconsidered as a resilient influence channel when platforms are contested.",
-          "url": "https://ibgnews.com/2026/12/28/shortwave-radio-returns-is-china-preparing-to-win-the-next-global-information-war/"
+          "title": "Unverified claim of a January attack on British undersea cables",
+          "summary": "The Disinformation Commission reported on Tuesday that an unverified X claim of a planned January attack on British undersea cables, first posted 27 Dec with a disclaimer, mutated within two days into accusations of a government false-flag plot across 861 matching posts, with no public evidence for the attack or government involvement and no sign of state coordination found.",
+          "why": "A case study in how a single unverified post hardens into conspiracy fact around critical infrastructure.",
+          "url": "https://disinformationcommission.com/investigation/uk-north-sea-cable-false-flag-claim"
         },
         {
-          "title": "Disinformation in Poland: Risk Assessment, 27 Dec 2026",
-          "summary": "After an armed Russian Geran-5 drone exploded in eastern Poland, pro-Russian accounts within hours framed it as a Kyiv provocation; the assessment rates disinformation risk in Poland HIGH and rising.",
-          "why": "A live case of narrative pre-positioning around a kinetic incident on NATO's flank.",
-          "url": "https://www.gscentre.eu/post/disinformation-in-poland-risk-assessment-27-december-2026"
+          "title": "The Preloaded Frame: Adversary Information Architecture and the Port of Havana Strike",
+          "summary": "An analysis of 28-29 Dec argues the information response to the US Havana strike was prepositioned: near-identical legal language from Cuban ambassadors within hours, synchronised Xinhua and Iranian state-media framing, and a China-seeded Taiwan inference cluster growing 12-fold in 24 hours across six languages; it also notes US evidence photos were degraded by Western reporting identifying a US$300 civilian drone.",
+          "why": "If accurate, narrative infrastructure is being pre-built for crises — and Taiwan is already a seeded inference target.",
+          "url": "https://chinesecognitivewarfare.substack.com/p/the-preloaded-frame-adversary-information"
         }
       ]
     }
