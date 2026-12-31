@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-30",
-  "display_date": "Wednesday, 30 December 2026",
+  "date": "2026-12-31",
+  "display_date": "Thursday, 31 December 2026",
   "tldr": [
-    "Singapore: MFA said Singapore is deeply concerned by US strikes on Cuba and opposes force in contravention of international law, as data breaches hit Singapore Pools (about 494,000 customers) and Action for AIDS.",
-    "Technology: Google said a hacker stole code from two Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in what experts call the first disclosed AI code theft from a major firm.",
-    "Finance & global markets: Wall Street fell for a second day with the 10-year Treasury yield above 5%, while Indonesia's rupiah hit a record low after a new 60% mining levy.",
-    "Defence & military: Britain and France refused to back US Cuba strikes at the UN, Russia and Ukraine prepared to exchange 1,400 prisoners on 30-31 Dec, and another tanker was struck in Hormuz.",
-    "Information warfare & information operations: Southeast Asia leads — Malaysia's Cybercrimes Act 2026, covering malicious deepfakes, takes effect 1 Jan; globally, Atlantic Council warned Russia's information war on Europe is escalating."
+    "Singapore: PM Wong said Budget 2027 will add support for households and businesses while building buffers against shocks, as MAS/CSA traced the Maybank breach to authentication flaws and MAS fined three firms S$5.5m for AML/CFT breaches.",
+    "Technology: SpaceX reportedly used Anthropic's Claude to train Grok, Anthropic foiled similar break-in attempts to Google's Gemini code theft, and Oracle lined up up to US$15.7b from Broadcom for OpenAI chips.",
+    "Finance & global markets: World shares stayed down and oil fell after hawkish Fed minutes signalled more rate hikes, with gold slipping and emerging-market investor mood at a two-year low.",
+    "Defence & military: Russia and Ukraine swapped 350 prisoners each but Moscow pounded Ukraine's power grid before the New Year truce; Iran reportedly retains over 70% of its prewar missiles, and the Pentagon says China is improving options to take Taiwan by force.",
+    "Information warfare & information operations: Southeast Asia leads — the Philippines' NBI subpoenaed six vloggers over false Marcos health posts it calls coordinated disinformation, and Indonesia debunked an AI-fabricated poverty-line video; globally, researchers warn AI agents could soon run whole influence campaigns."
   ],
   "categories": [
     {
       "name": "Singapore",
       "stories": [
         {
-          "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
-          "summary": "MFA said on Tuesday (29 Dec) Singapore is deeply concerned by the US strikes on Havana, opposes the threat or use of force in contravention of international law and the UN Charter, and urged restraint and dialogue; no Singaporeans are e-registered in Cuba and travel there should be deferred.",
-          "why": "Singapore is publicly rebuking a close partner's use of force — a small-state defence of the rules-based order.",
-          "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176"
+          "title": "Budget 2027 to offer more help for households and businesses, buffer for unexpected shocks: PM Wong",
+          "summary": "PM Lawrence Wong said in a Dec 30 video message that Budget 2027, to be delivered by Second Finance Minister Jeffrey Siow on Feb 12, will add immediate support for households and businesses, invest in ageing, families and infrastructure, and keep buffers for shocks, from a position of fiscal strength.",
+          "why": "It sets the direction for next year's household support, business costs and Singapore's resilience spending.",
+          "url": "https://www.businesstimes.com.sg/singapore/budget-2027-offer-more-help-households-and-businesses-buffer-unexpected-shocks-pm-wong"
         },
         {
-          "title": "About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
-          "summary": "Singapore Pools said on Tuesday it detected on 26 Dec unauthorised access to its customer identity-verification system, exposing names, ID numbers, addresses, dates of birth and nationalities of about 494,000 people who verified at branches or by video; Singpass users were not affected and affected customers will be emailed today.",
-          "why": "Nearly half a million identity records in one breach, in a week of Singapore cyber incidents, raises impersonation and scam risk.",
-          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+          "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+          "summary": "MAS and CSA said on Dec 30 that two flaws in Maybank Singapore's consumer internet banking authentication, including a second-factor bypass, let an attacker make S$227,000 in unauthorised transfers from 138 of about 1,160 affected customers; other major banks showed no similar vulnerabilities.",
+          "why": "It pins the breach on bank-specific flaws rather than a sector-wide weakness, but keeps scrutiny on bank app security.",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
         },
         {
-          "title": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
-          "summary": "Second Minister for Finance Jeffrey Siow, who entered politics in May 2025 and is also transport minister, will deliver the Budget statement on 12 Feb, MOF announced on Tuesday; analysts told CNA this morning it signals PM Lawrence Wong's confidence and tests Siow on a bigger stage, without yet deciding the next finance minister.",
-          "why": "Who delivers the Budget is a leadership signal — and 12 Feb sets fiscal priorities for FY2027.",
-          "url": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551"
+          "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total $5.5 million",
+          "summary": "MAS fined CIMB Bank Singapore S$2.2m, CGS International Securities S$1.9m and Raffles Family Office S$1.4m for multi-year anti-money-laundering and counter-terrorism-financing breaches, including failures to review suspicious transactions and corroborate higher-risk customers' source of wealth.",
+          "why": "A second MAS enforcement round in about a week underlines tighter scrutiny of financial-crime controls in Singapore.",
+          "url": "https://WWW.STRAITSTIMES.COM/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million"
         },
         {
-          "title": "Action for AIDS Singapore reports data breach, ransom demand",
-          "summary": "AfA Singapore said on Tuesday it received an anonymous ransom email on Monday claiming data was extracted from its anonymous and mobile HIV testing registration system; a dark-web post on 27 Dec offered 16,853 booking records, reportedly including test results and sexual history, for US$2,000, and AfA has reported the matter to police, CDA and MOH while checking validity.",
-          "why": "Alleged exposure of HIV test data is among the most sensitive breaches possible, with extortion attached.",
-          "url": "https://www.straitstimes.com/singapore/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online"
+          "title": "New traffic laws will crack down on errant road users in 2027 amid increase in accidents",
+          "summary": "Laws passed in 2026 take effect in 2027: from Mar 1 drink-driving alcohol limits fall by more than half with jail possible for first-time offenders, phone-in-hand driving offences are easier to prove, and from Jan 1 the demerit-point suspension threshold drops from 24 to 18 points in 24 months.",
+          "why": "Drivers face materially tougher penalties in 2027 as authorities try to reverse rising accidents and deaths.",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/new-traffic-laws-will-crack-down-on-errant-road-users-in-2027-amid-increase-in-accidents"
         }
       ]
     },
@@ -42,28 +42,28 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "summary": "Google said on Tuesday a hacker exploited a vulnerability involving an employee credential to enter a cloud testing environment on 24-25 Dec and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon; it filed an SEC material-cybersecurity disclosure, says no customer, user or training data was accessed, and experts call it the first disclosed AI code theft from a major Silicon Valley firm.",
-          "why": "Frontier AI model code is now a theft target — and Carbon is a cyber-capable model withheld from the public for safety.",
-          "url": "https://www.gmanetwork.com/news_b1zd3v/scitech/technology/1014083/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/story/?amp"
+          "title": "SpaceX used Anthropic AI to train Grok, report says",
+          "summary": "The New York Times reported Dec 30 that SpaceX engineers covertly used Anthropic's Claude models for over a year to train Grok, prompting complaints and access cutoffs at SpaceX and Tesla; Elon Musk said he briefly cut access himself over a 'tainted data' dispute and restored it within days.",
+          "why": "Model distillation between rivals is becoming a flashpoint even as Anthropic rents huge computing capacity from SpaceX.",
+          "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports"
         },
         {
-          "title": "SpaceX seeks US approval for Lunarlink moon network",
-          "summary": "SpaceX filed with the FCC to launch Lunarlink, a 605-satellite constellation — 288 in lunar orbit and 317 in cislunar space — to provide high-capacity communications for the lunar surface and spacecraft travelling to the Moon, with waivers sought where Earth-orbit rules do not fit.",
-          "why": "SpaceX is trying to own the communications backbone for a permanent lunar presence before rivals license theirs.",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
+          "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "summary": "Reuters reported Anthropic detected and foiled break-in attempts similar to those Google disclosed for its Gemini models, with no indication anything was stolen and no impact to source code, data, models or weights; whether the same actor was involved is unknown.",
+          "why": "Frontier AI labs are now prime espionage targets, and attempts appear broader than the single disclosed Google theft.",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
         },
         {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "summary": "XPeng founder He Xiaopeng told TechCrunch he expects humanoid robotics to generate more profit than its car business within three to four years, with mass production of the IRON robot starting in January 2027, business customers first and 30-40 languages targeted by Q1 2027.",
-          "why": "A major EV maker is betting its profit future on humanoids, with production weeks away.",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+          "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips: Report",
+          "summary": "The Information reported Oracle arranged to borrow up to US$15.7b from Broadcom to buy OpenAI's custom Jalapeño chips, possibly owning and leasing them back to OpenAI; matching loan terms appear in both firms' filings, though neither named the other.",
+          "why": "Vendor-financed AI silicon at this scale deepens the circular funding questions around the AI buildout.",
+          "url": "https://www.cnbctv18.com/technology/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report-20062517.htm"
         },
         {
-          "title": "Musk, Altman, Zuckerberg, Amodei to testify at House AI hearing",
-          "summary": "Elon Musk, Sam Altman, Mark Zuckerberg and Dario Amodei are to testify at a US House hearing on AI, NBC News reported this morning (headline as listed in Google News; publisher page not separately opened).",
-          "why": "The four most powerful AI executives facing Congress together signals a new phase of US AI oversight.",
-          "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+          "title": "Banks tighten cyber defences amid wave of year-end attacks",
+          "summary": "Reuters reported banks across Asia and Europe are restricting online services and tightening defences after holiday-season attacks exploiting AI-assisted vulnerability hunting, with regulators stepping up scrutiny and some services temporarily disrupted.",
+          "why": "The same AI-enabled attack wave hitting Singapore institutions is forcing defensive changes across global banking.",
+          "url": "https://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
         }
       ]
     },
@@ -71,28 +71,28 @@
       "name": "Finance & global markets",
       "stories": [
         {
-          "title": "U.S. stocks extend losses as chip shares slide",
-          "summary": "US stocks closed lower on Tuesday for a second session — S&P 500 down 0.34% to 7,393.40, Nasdaq down 0.61% to 24,936.33, Dow down 0.05% to 50,455.94 — as chip shares slid, Treasury yields rose for a ninth session with the 10-year above 5%, and Brent settled 0.87% lower at US$89.37 despite Hormuz tanker attacks.",
-          "why": "Yields above 5% plus chip-export curbs are capping the AI trade into year-end, ahead of Fed minutes.",
-          "url": "https://english.news.cn/20261230/9d1256900ed5450a988110b0e333472c/c.html"
+          "title": "World shares stay down after hawkish Fed minutes, oil drops",
+          "summary": "Global shares and Wall Street fell on Dec 30 after Fed minutes showed officials still worried about inflation and nearly all expecting further rate hikes; the S&P 500 lost 0.84%, oil fell about 3% on a surprise US inventory rise, and gold slipped.",
+          "why": "Higher-for-longer US rates into 2027 pressure equities, the dollar's rivals and Singapore's imported financial conditions.",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
         },
         {
-          "title": "Indonesian stocks tumble as new mining tax hits market, rupiah hits record low",
-          "summary": "Jakarta shares fell to a near two-week low on Tuesday after a finance ministry decree imposed an additional levy of 60% of total benefit on some miners, while the rupiah hit a record low of 18,487 per US dollar; foreign investors have pulled a record US$5.63 billion from Indonesian equities this year.",
-          "why": "Southeast Asia's largest economy faces a market rout and record-low currency — regional spillover risk for Singapore investors.",
-          "url": "https://www.zaobao.com.sg/en/finance/world/indonesian-stocks-fall-two-week-low-mining-tax-rupiah-hits-record-low"
+          "title": "Gold slips as Fed rate hike bets, stronger dollar weigh on bullion",
+          "summary": "Spot gold dipped about 0.5% to around US$3,526 an ounce after the Fed minutes, extending a two-day slump, while silver fell 2% and the Bloomberg Dollar Spot Index rose 0.2%.",
+          "why": "Even haven assets are struggling against a strong dollar and 5%-plus Treasury yields.",
+          "url": "https://www.moneycontrol.com/news/business/gold-slips-as-fed-rate-hike-bets-stronger-dollar-weigh-on-bullion-14114143.html"
         },
         {
-          "title": "North Korea stole a record $6.95 billion in crypto in 2026; this one hack accounted for over 90%",
-          "summary": "South Korea's National Intelligence Service said on Tuesday North Korea stole a record 9.3 trillion won (US$6.95 billion) in virtual assets from overseas firms in 2026, with the October Binance heist of about US$6.3 billion accounting for roughly 91%; Pyongyang uses hacking to earn foreign currency and evade sanctions, NIS said.",
-          "why": "Crypto theft at this scale is state financing for weapons programmes, not ordinary crime.",
-          "url": "https://www.moneycontrol.com/news/business/north-korea-stole-a-record-6-95-billion-in-crypto-in-2026-this-one-hack-accounted-for-over-90-14112979.html/amp"
+          "title": "Emerging-market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+          "summary": "An HSBC survey put emerging-market investor sentiment at its weakest in two years, weighed down by expectations of further Fed tightening and doubts over the durability of the AI trade.",
+          "why": "Weak EM sentiment can mean thinner flows into Asian markets, including Singapore-listed names, into early 2027.",
+          "url": "https://www.reuters.com/markets/europe/emerging-market-investor-mood-2-year-low-fed-ai-fears-mount-hsbc-survey-shows-2026-12-30/"
         },
         {
-          "title": "S. Korea to issue 219.8 tln won in state bonds in 2027",
-          "summary": "South Korea plans to issue 219.8 trillion won (US$165.3 billion) in state bonds in 2027, down 5.9 trillion won from the 2026 plan, with 55-60% sold in the first half, the finance ministry said on Tuesday.",
-          "why": "Seoul adding less new debt matters for Asian bond supply as US yields stay above 5%.",
-          "url": "https://en.yna.co.kr/view/AEN20261229005800320"
+          "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+          "summary": "Bloomberg reported the oil market faces a forecast supply surplus in 2027 after a crisis-hit 2026 in which benchmarks still headed for their biggest annual gains since 2021 despite Wednesday's drop.",
+          "why": "A 2027 surplus would ease energy costs for Singapore but squeeze the trading and refining margins it hosts.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
         }
       ]
     },
@@ -100,34 +100,34 @@
       "name": "Defence & military",
       "stories": [
         {
-          "title": "France, UK make rare break with NATO ally US over Cuba strikes at UN",
-          "summary": "Britain and France refused to support US strikes on Cuba at an emergency UN Security Council meeting on Tuesday, with London saying it had not seen evidence justifying the action in international law and Paris deploring a violation of international law; China and Russia condemned the attack and the council took no action.",
-          "why": "A transatlantic split over use of force, days after Singapore voiced the same legal concern.",
-          "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+          "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+          "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30, but Russia launched about 55 missiles and nearly 350 drones at Ukraine's power sector, knocking out power to seven of Kyiv's ten districts, hours before a 48-hour New Year truce was due to start.",
+          "why": "Ukraine's dwindling ballistic-missile interceptors, not diplomacy, remain the binding constraint on its air defence.",
+          "url": "https://www.channelnewsasia.com/world/ukraine-russia-pow-swap-new-year-truce-6743751"
         },
         {
-          "title": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31",
-          "summary": "Russia and Ukraine will exchange 1,400 prisoners over today and tomorrow, 700 from each side in Belarus, completing a 3,400-prisoner swap agreed in Abu Dhabi — the largest in nearly five years of war — with a 48-hour New Year pause in fighting also planned.",
-          "why": "The swap is one of few concrete results of US-led peace efforts, even as Kyiv warns of a new Russian missile strike.",
-          "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811"
+          "title": "Iran Retains 70% Missile Stockpile Despite US-Israeli Strikes, Intelligence Reveals",
+          "summary": "The Washington Post reported classified US assessments found Iran retained over 70% of its prewar missile stockpiles and mobile launchers, is rebuilding production underground, and is producing hundreds of Shahed drones a month — contradicting claims its programme was destroyed.",
+          "why": "If accurate, Iran keeps the ability to threaten Gulf shipping and US bases, keeping Hormuz risk priced into energy markets.",
+          "url": "https://gulfnews.com/world/mena/iran-retains-70-of-missile-stockpiles-despite-us-israeli-strikes-intelligence-report-says-1.500801113"
         },
         {
-          "title": "Trump weighs renewed military operations against Iran as US and Israel coordinate strategy",
-          "summary": "Trump is weighing resuming major military operations against Iran in coming weeks, Axios reported citing two US sources, as VP JD Vance met Israeli national security adviser Nitzan Alon on Tuesday and Washington and Israel set up joint strategic talks on Iran; Tehran has not replied to a US proposal for direct talks without sanctions relief.",
-          "why": "A second US-Israel campaign against Iran would hit Hormuz shipping and energy prices again.",
-          "url": "https://www.thehindubusinessline.com/news/world/trump-weighs-resuming-major-military-operations-against-iran-in-coming-weeks/article71870428.ece"
+          "title": "China advances military capabilities, Pentagon says, as Taiwan concerns grow",
+          "summary": "The Pentagon's annual China Military Power Report said the PLA increased operations around Taiwan in 2025, rehearsed blockade elements and live-fire missile drills closest to the island since 1996, and is improving options to unify by force, while its nuclear stockpile stayed between 600 and 700 warheads.",
+          "why": "It is Washington's authoritative annual read on the Taiwan contingency that most directly affects Southeast Asian security.",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/china-advances-military-capabilities-pentagon-says-as-taiwan-concerns-grow"
         },
         {
-          "title": "Tanker Struck in Hormuz: UKMTO Warns of Rising Gulf Shipping Risks",
-          "summary": "An inbound tanker was struck by an unknown projectile in the Strait of Hormuz, UKMTO reported in an alert issued 12.30am Gulf time today (2030 UTC Tuesday); crew were safe with no environmental impact, in the latest of repeated December tanker incidents.",
-          "why": "Hormuz remains under fire despite US claims of control — directly relevant to Singapore's energy lifeline.",
-          "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+          "summary": "Defense News reported Neros is shipping its Bandit interceptor drone — about 300 km/h, 15 km engagement range, designed to collide with Group 3 and smaller drones including Shaheds — to US Special Operations Command, the Marine Corps and Ukraine.",
+          "why": "Cheap kinetic interceptors are the emerging answer to mass one-way attack drones, a lesson Singapore's SAF is also absorbing.",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/"
         },
         {
-          "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
-          "summary": "Bangladesh is turning to China for fighter jets to modernise its air force, Defense News reported overnight (headline as listed in Google News; publisher page not separately opened).",
-          "why": "Another Asian air force choosing Chinese fighters shifts regional procurement and influence balances.",
-          "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/"
+          "title": "North Korean Leader Condemns US over Cuba, Says Nuclear Weapons Expansion Protects His Country",
+          "summary": "Kim Jong Un told North Korea's parliament it has deployed more mobile and underground ICBMs this year, with two new strategic missile units entering combat alert in January 2027, citing US strikes on Cuba to justify permanently cementing North Korea as a nuclear weapons state.",
+          "why": "Pyongyang is using US operations elsewhere to legitimise a larger, more survivable nuclear deterrent in Northeast Asia.",
+          "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country"
         }
       ]
     },
@@ -135,28 +135,22 @@
       "name": "Information warfare & information operations",
       "stories": [
         {
-          "title": "PMO: New cybercrime law with cross-border powers kicks in Jan 1",
-          "summary": "Malaysia's Cybercrimes Act 2026 takes effect 1 Jan 2027, replacing the Computer Crimes Act 1997, the Prime Minister's Office said on Tuesday; it covers offences including distribution of manipulated digital content and malicious deepfakes used to commit offences, with cross-border reach. Regional angle: an ASEAN state criminalising AI-enabled deception as information harm.",
-          "why": "Malaysia is setting a regional template for deepfake enforcement that Singapore watchers will compare with POFMA/FICA.",
-          "url": "https://www.malaymail.com/amp/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793"
+          "title": "NBI mulls sedition, anti-terror charges against 'fake news' vloggers",
+          "summary": "The Philippines' National Bureau of Investigation subpoenaed six vloggers over false posts claiming President Ferdinand Marcos Jr. had a stroke, calling the activity possibly coordinated and inauthentic disinformation rather than isolated posts; possible charges under study include cyber libel, inciting to sedition and the Anti-Terrorism Act. Regional angle: a Southeast Asian state treating health rumours about its leader as an organised information operation, with some vloggers believed to be overseas.",
+          "why": "It shows regional governments escalating from fact-checking to criminal process against alleged coordinated falsehoods — with press-freedom questions attached.",
+          "url": "https://tribune.net.ph/amp/story/2026/12/30/nbi-mulls-sedition-anti-terror-charges-against-fake-news-vloggers"
         },
         {
-          "title": "Europe must act to defend against Russia's escalating information war",
-          "summary": "Atlantic Council authors argued on Tuesday Russia budgeted US$1.8 billion on state media and propaganda in 2026, Kremlin-aligned networks have spread over 15 million articles in three years — increasingly poisoning AI answers — and Europe must build military and civilian information capabilities and communicate proactively in crises, citing a fabricated Macron-Burnham transcript.",
-          "why": "AI systems treating Kremlin content as credible is a new attack surface for every democracy, including in Asia.",
-          "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/"
+          "title": "Jakarta poverty line of Rp22 thousand a day is a hoax, official data show",
+          "summary": "Statistics Indonesia (BPS) said a circulating AI-fabricated video citing a Rp22,000-a-day poverty line is not an official statement; Jakarta's household poverty line was about Rp4.53m a month in March 2026, and the Communication and Digital Affairs Ministry categorised the video as a hoax. Regional angle: synthetic media impersonating an Indonesian official to distort economic data.",
+          "why": "AI impersonation of officials is now a routine regional information hazard, forcing agencies into rapid public debunks.",
+          "url": "https://baswara.id/en/fact-check/jakarta-poverty-line-of-rp22-thousand-a-day-is-a-hoax-official-data-sh-unhwm3"
         },
         {
-          "title": "Unverified claim of a January attack on British undersea cables",
-          "summary": "The Disinformation Commission reported on Tuesday that an unverified X claim of a planned January attack on British undersea cables, first posted 27 Dec with a disclaimer, mutated within two days into accusations of a government false-flag plot across 861 matching posts, with no public evidence for the attack or government involvement and no sign of state coordination found.",
-          "why": "A case study in how a single unverified post hardens into conspiracy fact around critical infrastructure.",
-          "url": "https://disinformationcommission.com/investigation/uk-north-sea-cable-false-flag-claim"
-        },
-        {
-          "title": "The Preloaded Frame: Adversary Information Architecture and the Port of Havana Strike",
-          "summary": "An analysis of 28-29 Dec argues the information response to the US Havana strike was prepositioned: near-identical legal language from Cuban ambassadors within hours, synchronised Xinhua and Iranian state-media framing, and a China-seeded Taiwan inference cluster growing 12-fold in 24 hours across six languages; it also notes US evidence photos were degraded by Western reporting identifying a US$300 civilian drone.",
-          "why": "If accurate, narrative infrastructure is being pre-built for crises — and Taiwan is already a seeded inference target.",
-          "url": "https://chinesecognitivewarfare.substack.com/p/the-preloaded-frame-adversary-information"
+          "title": "AI agents could be tasked with running disinformation drives, experts warn",
+          "summary": "Alan Turing Institute researcher Sam Stockwell told The Guardian the whole pipeline of an influence operation could soon be delegated to AI agents that pick narratives, time posts and vary wording to evade bot detection, citing Anthropic-disclosed cases of agents impersonating dissidents and luring jobseekers to Russia's front line.",
+          "why": "Automation lowers the cost and raises the persistence of influence operations aimed at publics including Singapore's.",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
         }
       ]
     }
